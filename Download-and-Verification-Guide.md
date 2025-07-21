@@ -55,19 +55,19 @@ shasum -a 256 CAps_v2.1.1.exe
 If the hash output matches what’s in the verification file, you’re good to go.
 
 
-📎 Related Files
-| File Name | Purpose | 
-| CAps_v2.1.1.exe | The main application | 
-| CAps_v2.1.1.exe.sig | GPG signature for verification | 
-| CAps_public.asc | CAps public key (import into GPG/Kleopatra) | 
-| Verify_Hashes_2.1.1.txt | Official hash values for all downloads | 
+## Related Files
+
+- **CAps_v2.1.1.exe** — The main application
+- **CAps_v2.1.1.exe.sig** — GPG signature for verification
+- **CAps_public.asc** — CAps public key (import into GPG/Kleopatra)
+- **Verify_Hashes_2.1.1.txt** — Official hash values for all downloads| 
 
 
 
-🕰️ Optional (Coming Soon): Verify Timestamp
+## (Coming Soon): Verify Timestamp
 Future CAps releases may include .ots timestamp files to prove when an asset was cryptographically sealed. Stay tuned for instructions.
 
-📘 Additional Resources
+## Additional Resources
 - Homepage & Download Portal
 - verify.html Trust Guide
 - CAps GitHub Repo
