@@ -39,7 +39,7 @@ gpg: using RSA key [fingerprint]
 gpg: Good signature from "CAps Trust <toshon.tech@gmail.com>"
 ```
 
-### ⚠️ If you see a “WARNING: This key is not certified with a trusted signature,” that’s normal unless you've manually set the key as trusted. The signature itself is still valid.
+#### ⚠️ If you see a “WARNING: This key is not certified with a trusted signature,” that’s normal unless you've manually set the key as trusted. The signature itself is still valid.
 
 ## Step 3: Check the Hash
 Confirm the downloaded file matches our published hash values:
