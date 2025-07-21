@@ -1,4 +1,4 @@
-# 🧪 Download + Verification Guide
+# Download + Verification Guide
 
 CAps prioritizes user trust and download integrity. This guide walks you through how to confirm your download hasn’t been tampered with—and that it came directly from the CAps author.
 
