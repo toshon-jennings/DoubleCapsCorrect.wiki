@@ -13,7 +13,7 @@ CAps prioritizes user trust and download integrity. This guide walks you through
 
 ---
 
-## 🔐 Step 1: Import the Public Key
+## Step 1: Import the Public Key
 
 Use GPG or Kleopatra to add the CAps public key to your keyring:
 
@@ -23,19 +23,23 @@ gpg --import CAps_public.asc
 
 This allows your system to recognize signatures made by CAps and validate their authenticity.
 
-## 📍 Step 2: Verify the Signature
-Run this command to confirm the .sig file matches the binary:
-gpg --verify CAps_v2.1.1.exe.sig CAps_v2.1.1.exe
+## Step 2: Verify the Signature
+
+Once the CAps public key is imported (from Step 1), you can confirm that the binary file was signed by that key—proving it hasn’t been altered.
+
+Verification Command
+Run:
+```gpg --verify CAps_v2.1.1.exe.sig CAps_v2.1.1.exe```
 
 
-If the signature is valid and tied to the CAps public key, you’ll see an output like:
-Good signature from "CAps Release Key <caps@trust.local>"
+This tells GPG to check the detached signature (.sig) against the actual executable. If everything matches, you’ll see something like:
+gpg: Signature made [timestamp]
+gpg: using RSA key [fingerprint]
+gpg: Good signature from "CAps Trust <toshon.tech@gmail.com>"
 
+### ⚠️ If you see a “WARNING: This key is not certified with a trusted signature,” that’s normal unless you've manually set the key as trusted. The signature itself is still valid.
 
-⚠️ If you see a “WARNING: This key is not certified with a trusted signature,” that’s normal unless you've manually set the key as trusted. The signature itself is still valid.
-
-
-🧪 Step 3: Check the Hash
+## Step 3: Check the Hash
 Confirm the downloaded file matches our published hash values:
 On Windows:
 certutil -hashfile CAps_v2.1.1.exe SHA256
