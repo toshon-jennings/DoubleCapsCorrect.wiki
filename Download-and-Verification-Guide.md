@@ -68,6 +68,12 @@ If the hash output matches what’s in the verification file, you’re good to g
 Future CAps releases may include .ots timestamp files to prove when an asset was cryptographically sealed. Stay tuned for instructions.
 
 ## Additional Resources
-- Homepage & Download Portal
-- verify.html Trust Guide
-- CAps GitHub Repo
+
+- 🌐 [Homepage & Download Portal](https://toshon-jennings.github.io/DoubleCapsCorrect/)  
+  Primary download zone with trust-first onboarding
+
+- 🔐 [verify.html Trust Guide](https://toshon-jennings.github.io/DoubleCapsCorrect/verify.html)  
+  Step-by-step verification instructions in plain HTML
+
+- 💻 [CAps GitHub Repository](https://github.com/toshon-jennings/DoubleCapsCorrect)  
+  Source code, issues, and release packages
