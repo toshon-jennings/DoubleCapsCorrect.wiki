@@ -33,9 +33,9 @@ Run:
 
 
 This tells GPG to check the detached signature (.sig) against the actual executable. If everything matches, you’ll see something like:
-gpg: Signature made [timestamp]
+```gpg: Signature made [timestamp]
 gpg: using RSA key [fingerprint]
-gpg: Good signature from "CAps Trust <toshon.tech@gmail.com>"
+gpg: Good signature from "CAps Trust <toshon.tech@gmail.com>"```
 
 ### ⚠️ If you see a “WARNING: This key is not certified with a trusted signature,” that’s normal unless you've manually set the key as trusted. The signature itself is still valid.
 
