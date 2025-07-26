@@ -1,1 +1,1 @@
-Welcome to the DoubleCapsCorrect wiki!
+Welcome to the DoubleCapsCorrect ("CAps") wiki!
