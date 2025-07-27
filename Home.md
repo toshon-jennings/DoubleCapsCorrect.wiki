@@ -16,10 +16,10 @@ Welcome to the CAps Wiki—your go-to resource for understanding, deploying, and
 
 ## 📁 Central Resources
 
-- [About Toshon](/caps-cortex/about.md) — Creator, steward, and cockpit architect  
-- [Wiki Index](/caps-cortex/wiki.md) — Full list of topics and nav anchors  
-- [Future List](/caps-cortex/future.md) — Logged items for parity and restoration  
-- [Process Insights](/caps-cortex/insights.md) — Development trail and trust markers
+- [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) — Creator, steward, and cockpit architect  
+- [Wiki Index]((https://toshon-jennings.github.io/caps-cortex/wiki-index.html) — Full list of topics and nav anchors  
+- [Future List](https://toshon-jennings.github.io/caps-cortex/) — Logged items for parity and restoration  
+- [Process Insights](https://toshon-jennings.github.io/caps-cortex/process-insights.html) — Development trail and trust markers
 
 ---
 
