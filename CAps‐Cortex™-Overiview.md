@@ -1,5 +1,3 @@
-# CAps-Cortex Overview
-
 ## What Is CAps-Cortex?
 CAps-Cortex™ is the underlying logic layer that coordinates correction intent, metadata tagging, and cockpit decisions within the CAps utility. It's not just a ruleset—it’s a philosophy for streamlining revision workflows with clarity, precision, and cognitive trust.
 
