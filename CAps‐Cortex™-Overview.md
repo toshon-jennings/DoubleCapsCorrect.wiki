@@ -1,6 +1,6 @@
 # A Methodology for Structured Insight
 
-## What Is CAps-Cortex?
+## What Is CAps-Cortex™?
 CAps-Cortex™ isn’t software. It’s my personal framework for understanding and improving CAps—through consistent documentation, correction markup, and reflection. It helps me track what’s working, notice patterns, and learn from revision behavior over time.
 
 ## Why This Exists
@@ -11,12 +11,12 @@ I use CAps-Cortex to:
 
 <h2>Structure and Surfaces</h2>
 
-<p>CAps-Cortex lives across multiple cockpit surfaces. Each page plays a distinct role in helping me learn from correction behavior, trace revision logic, and deepen my collaborative rhythm with Copilot. Together, they shape a methodology—not a spec.</p>
+<p>CAps-Cortex™ lives across multiple cockpit surfaces. Each page plays a distinct role in helping me learn from correction behavior, trace revision logic, and deepen my collaborative rhythm with Copilot. Together, they shape a methodology—not a spec.</p>
 
 <ul>
   <li>
     <a href="https://toshon-jennings.github.io/caps-cortex/" target="_blank" rel="noopener noreferrer">
-      Main Cortex Portal
+      Main CAps-Cortex™ Portal
     </a><br>
     This is the conceptual homepage for CAps-Cortex. It defines how revision logic flows, how correction intent gets modeled, and why this structure matters.
   </li>
