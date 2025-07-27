@@ -1,7 +1,7 @@
 ## 🏷️ Trademark Usage Policy for CAps™
 
 ### Overview
-The name “[Project Name]™” and associated branding elements (including logo, tagline, and visual identity) are trademarks of the project steward. While the software is licensed under the **GNU AGPLv3**, the trademark is governed by this separate usage policy.
+The name “CAps™” and associated branding elements (including logo, tagline, and visual identity) are trademarks of the project steward. While the software is licensed under the **GNU AGPLv3**, the trademark is governed by this separate usage policy.
 
 ### Permitted Uses
 You may use the “CAps™” name and logo to:
