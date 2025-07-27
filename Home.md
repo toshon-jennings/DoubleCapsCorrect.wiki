@@ -24,5 +24,3 @@ Welcome to the CAps Wiki—your go-to resource for understanding, deploying, and
 ---
 
 This wiki exists to reflect _how CAps behaves, evolves, and thinks_. If you're a contributor, user, or curious observer, you're welcome to explore—and if something feels off, odds are it’s already being restored.
-
----
