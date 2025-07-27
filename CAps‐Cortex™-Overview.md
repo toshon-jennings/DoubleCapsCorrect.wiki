@@ -11,9 +11,9 @@ I use CAps-Cortex to:
 
 ## Structure and Surfaces
 CAps-Cortex lives across multiple cockpit pages:
-- [Main Cortex Portal](https://toshon-jennings.github.io/caps-cortex/): overview, logic paths, intent modeling
-- [Project Log](https://toshon-jennings.github.io/caps-cortex/project-log.html): timestamped entries, correction outcomes, audit notes
-- [Process Insights](https://toshon-jennings.github.io/caps-cortex/process-insights.html): patterns, friction points, markup philosophy
+- [Main Cortex Portal](https://toshon-jennings.github.io/caps-cortex/){:target="_blank"}: overview, logic paths, intent modeling
+- [Project Log](https://toshon-jennings.github.io/caps-cortex/project-log.html){:target="_blank"}: timestamped entries, correction outcomes, audit notes
+- [Process Insights](https://toshon-jennings.github.io/caps-cortex/process-insights.html){:target="_blank"}: patterns, friction points, markup philosophy
 
 ## How I Use It
 - ✍🏾 Every correction funnels through intent-aware markup that preserves trust
