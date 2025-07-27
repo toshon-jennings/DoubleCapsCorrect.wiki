@@ -18,32 +18,28 @@ Welcome to the CAps Wiki—your go-to resource for understanding, deploying, and
   <h2>📁 Central Resources</h2>
   <ul>
     <li>
-      <strong>About Toshon</strong><br />
-      Creator, steward, and cockpit architect<br />
       <a href="https://toshon-jennings.github.io/about.html" target="_blank" rel="noopener noreferrer">
-        https://toshon-jennings.github.io/about.html
-      </a>
+        <strong>About Toshon</strong>
+      </a><br />
+      Creator, steward, and cockpit architect
     </li>
     <li>
-      <strong>Wiki Index</strong><br />
-      Full list of topics and nav anchors<br />
       <a href="https://toshon-jennings.github.io/wiki-index.html" target="_blank" rel="noopener noreferrer">
-        https://toshon-jennings.github.io/wiki-index.html
-      </a>
+        <strong>Wiki Index</strong>
+      </a><br />
+      Full list of topics and nav anchors
     </li>
     <li>
-      <strong>Future List</strong><br />
-      Logged items for parity and restoration<br />
       <a href="https://toshon-jennings.github.io/future-list.html" target="_blank" rel="noopener noreferrer">
-        https://toshon-jennings.github.io/future-list.html
-      </a>
+        <strong>Future List</strong>
+      </a><br />
+      Logged items for parity and restoration
     </li>
     <li>
-      <strong>Process Insights</strong><br />
-      Development trail and trust markers<br />
       <a href="https://toshon-jennings.github.io/caps-cortex/process-insights.html" target="_blank" rel="noopener noreferrer">
-        https://toshon-jennings.github.io/caps-cortex/process-insights.html
-      </a>
+        <strong>Process Insights</strong>
+      </a><br />
+      Development trail and trust markers
     </li>
   </ul>
 </section>
