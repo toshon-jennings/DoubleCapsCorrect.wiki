@@ -1,6 +1,6 @@
-# 🔐 Building Trust with CAps
+# 🔐 Building Trust with CAps™
 
-Double Caps Correct ("CAps") isn't just a productivity tool—it's a confidence capsule. Every release is built with verifiability, transparency, and user empowerment in mind.
+Double-Caps Correct™ ("CAps™") isn't just a productivity tool—it's a confidence capsule. Every release is built with verifiability, transparency, and user empowerment in mind.
 
 ---
 
