@@ -1,6 +1,6 @@
-# 🅲 CAps Wiki – Correction Utility Knowledge Base
+# 🅲 CAps™ Wiki – A trust-first background executable for keyboard perfectionists.
 
-Welcome to the CAps Wiki—your go-to resource for understanding, deploying, and refining **DoubleCapsCorrect (CAps)**. This space is stewarded by its creator and cockpit architect, and reflects CAps’s core values: precision, clarity, and trust.
+Welcome to the CAps Wiki—your go-to resource for understanding, deploying, and refining **Double-Caps Correct™ ("CAps™")**. This space is stewarded by its creator and cockpit architect, and reflects CAps’s core values: precision, clarity, and trust.
 
 ---
 
