@@ -14,12 +14,31 @@ Welcome to the CAps Wiki—your go-to resource for understanding, deploying, and
 
 ---
 
-## 📁 Central Resources
-
-- [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) — Creator, steward, and cockpit architect  
-- [Wiki Index](https://toshon-jennings.github.io/caps-cortex/wiki-index.html) — Full list of topics and nav anchors  
-- [Future List](https://toshon-jennings.github.io/caps-cortex/) — Logged items for parity and restoration  
-- [Process Insights](https://toshon-jennings.github.io/caps-cortex/process-insights.html) — Development trail and trust markers
+<section id="central-resources">
+  <h2>📁 Central Resources</h2>
+  <ul>
+    <li>
+      <a href="https://toshon-jennings.github.io/about.html" target="_blank" rel="noopener noreferrer">
+        About Toshon — Creator, steward, and cockpit architect
+      </a>
+    </li>
+    <li>
+      <a href="https://toshon-jennings.github.io/wiki-index.html" target="_blank" rel="noopener noreferrer">
+        Wiki Index — Full list of topics and nav anchors
+      </a>
+    </li>
+    <li>
+      <a href="https://toshon-jennings.github.io/future-list.html" target="_blank" rel="noopener noreferrer">
+        Future List — Logged items for parity and restoration
+      </a>
+    </li>
+    <li>
+      <a href="https://toshon-jennings.github.io/caps-cortex/process-insights.html" target="_blank" rel="noopener noreferrer">
+        Process Insights — Development trail and trust markers
+      </a>
+    </li>
+  </ul>
+</section>
 
 ---
 
