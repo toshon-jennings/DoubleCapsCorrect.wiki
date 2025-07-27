@@ -35,9 +35,7 @@ I use CAps-Cortex to:
 </ul>
 
 ## How I Use It
-- ✍🏾 Every correction funnels through intent-aware markup that preserves trust
-- 🏷️ I tag each revision with metadata—like tone, grammar, user reasoning, or ambiguity defaults
-- 🛠 Insights from these tags help refine cockpit logic and steer future design choices
+While Git preserves every change, CAps-Cortex focuses on why changes matter. I log key milestones, breakthroughs, and structural decisions—so readers can trace the evolution without wading through noise. The markup isn’t just technical; it’s intentional.
 
 ## Design Principles
 - **No overwrite**: All changes extend—not replace—the cockpit’s trusted markup
