@@ -9,17 +9,30 @@ I use CAps-Cortex to:
 - 📒 Keep an evolving record of every revision decision and its rationale
 - 🧵 Maintain a structured relationship with Microsoft Copilot to surface meaning, not just automation
 
-## Structure and Surfaces
+<h2>Structure and Surfaces</h2>
 
-CAps-Cortex lives across multiple cockpit surfaces. Each page plays a distinct role in helping me learn from correction behavior, trace revision logic, and deepen my collaborative rhythm with Copilot. Together, they shape a methodology—not a spec.
+<p>CAps-Cortex lives across multiple cockpit surfaces. Each page plays a distinct role in helping me learn from correction behavior, trace revision logic, and deepen my collaborative rhythm with Copilot. Together, they shape a methodology—not a spec.</p>
 
-- [Main Cortex Portal](https://toshon-jennings.github.io/caps-cortex/){:target="_blank"}  
-  This is the conceptual homepage for CAps-Cortex. It defines how revision logic flows, how correction intent gets modeled, and why this structure matters.
-- [Project Log](https://toshon-jennings.github.io/caps-cortex/project-log.html){:target="_blank"}  
-  A timestamped journal of every cockpit refinement—tagged with rationale, outcomes, and audit notes. It shows how the Cortex grows by learning from real corrections.
-- [Process Insights](https://toshon-jennings.github.io/caps-cortex/process-insights.html){:target="_blank"}  
-  A space for reflection and pattern recognition. It explores ambiguity defaults, trust signals, and decisions that shaped the correction philosophy.
-
+<ul>
+  <li>
+    <a href="https://toshon-jennings.github.io/caps-cortex/" target="_blank" rel="noopener noreferrer">
+      Main Cortex Portal
+    </a><br>
+    This is the conceptual homepage for CAps-Cortex. It defines how revision logic flows, how correction intent gets modeled, and why this structure matters.
+  </li>
+  <li>
+    <a href="https://toshon-jennings.github.io/caps-cortex/project-log.html" target="_blank" rel="noopener noreferrer">
+      Project Log
+    </a><br>
+    A timestamped journal of every cockpit refinement—tagged with rationale, outcomes, and audit notes. It shows how the Cortex grows by learning from real corrections.
+  </li>
+  <li>
+    <a href="https://toshon-jennings.github.io/caps-cortex/process-insights.html" target="_blank" rel="noopener noreferrer">
+      Process Insights
+    </a><br>
+    A space for reflection and pattern recognition. It explores ambiguity defaults, trust signals, and decisions that shaped the correction philosophy.
+  </li>
+</ul>
 
 ## How I Use It
 - ✍🏾 Every correction funnels through intent-aware markup that preserves trust
