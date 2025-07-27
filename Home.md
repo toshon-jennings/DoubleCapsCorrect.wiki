@@ -18,19 +18,19 @@ Welcome to the CAps Wiki—your go-to resource for understanding, deploying, and
   <h2>📁 Central Resources</h2>
   <ul>
     <li>
-      <a href="https://toshon-jennings.github.io/about.html" target="_blank" rel="noopener noreferrer">
+      <a href="https://toshon-jennings.github.io/caps-cortex/about.html" target="_blank" rel="noopener noreferrer">
         <strong>About Toshon</strong>
       </a><br />
       Creator, steward, and cockpit architect
     </li>
     <li>
-      <a href="https://toshon-jennings.github.io/wiki-index.html" target="_blank" rel="noopener noreferrer">
+      <a href="https://toshon-jennings.github.io/caps-cortex/wiki-index.html" target="_blank" rel="noopener noreferrer">
         <strong>Wiki Index</strong>
       </a><br />
       Full list of topics and nav anchors
     </li>
     <li>
-      <a href="https://toshon-jennings.github.io/future-list.html" target="_blank" rel="noopener noreferrer">
+      <a href="https://toshon-jennings.github.io/caps-cortex/" target="_blank" rel="noopener noreferrer">
         <strong>Future List</strong>
       </a><br />
       Logged items for parity and restoration
