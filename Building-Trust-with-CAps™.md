@@ -45,7 +45,7 @@ We provide multiple assets to help users confirm the authenticity of each releas
 ## Why It Matters
 
 Your download shouldn’t be a leap of faith. CAps delivers full verification transparency with:
-- Plaintext trust guides (verify.html)
+- Plaintext trust guides
 - Frictionless homepage onboarding
 - Strong identity cues in asset names and structure
 
