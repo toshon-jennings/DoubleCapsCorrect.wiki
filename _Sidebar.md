@@ -1,9 +1,11 @@
 ## 🧭 Cockpit Sidebar
 
 - 🏠 [[Home]]
-- 🧬 [[About CAps / CRTA]]
+- 🧰 [[About CAps]]
+- 🧬 [[About Cert-Ready Technology Academy, LLC]]
 - 📜 [[Project Log]]
-- ❓📮 [[FAQ / Contact]]
+- ❓ [[FAQ]]
+- 📨 [[Contact]]
 - 📄 [[License & Attribution]]
 
 ### 🧠 Learning
