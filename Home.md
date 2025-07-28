@@ -33,7 +33,7 @@ The CAps Wiki is still being written, but I'm making updates regularly.
     </li>
     <li>
       <a href="https://toshon-jennings.github.io/caps-cortex/" target="_blank" rel="noopener noreferrer">
-        <strong>Future List</strong>
+        <strong>Do Now & Future Lists</strong>
       </a><br />
       Logged items for parity and restoration
     </li>
