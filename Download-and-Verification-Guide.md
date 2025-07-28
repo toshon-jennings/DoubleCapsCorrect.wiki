@@ -72,7 +72,7 @@ Future CAps releases may include ```.ots``` timestamp files to prove when an ass
 - 🌐 [Homepage & Download Portal](https://toshon-jennings.github.io/DoubleCapsCorrect/)  
   Primary download zone with trust-first onboarding
 
-- 🔐 [verify.html Trust Guide](https://toshon-jennings.github.io/DoubleCapsCorrect/verify.html)  
+- 🔐 [Trust Guide](https://toshon-jennings.github.io/DoubleCapsCorrect/verify.html)  
   Step-by-step verification instructions in plain HTML
 
 - 💻 [CAps GitHub Repository](https://github.com/toshon-jennings/DoubleCapsCorrect)  
