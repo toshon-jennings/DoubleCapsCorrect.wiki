@@ -65,7 +65,7 @@ If the hash output matches what’s in the verification file, you’re good to g
 
 
 ## (Coming Soon): Verify Timestamp
-Future CAps releases may include .ots timestamp files to prove when an asset was cryptographically sealed. Stay tuned for instructions.
+Future CAps releases may include ```.ots``` timestamp files to prove when an asset was cryptographically sealed. Stay tuned for instructions.
 
 ## Additional Resources
 
