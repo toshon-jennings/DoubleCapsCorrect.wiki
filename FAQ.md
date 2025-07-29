@@ -1,6 +1,6 @@
 #### Submit questions to toshon.tech@gmail.com
 
-## FAQs
+## Frequently Asked Questions
 
 <details class="faq-entry" id="what-does-caps-do">
 <summary><h3>What does CAps™ actually do?</h3></summary>
