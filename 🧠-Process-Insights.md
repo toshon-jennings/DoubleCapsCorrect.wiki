@@ -3,7 +3,7 @@ Insight: Maintain awareness of Copilot sync; update AI on completed actions to k
 
 Context: During cockpit refinement, I realized the importance of informing Copilot about completed tasks to ensure accurate status tracking and avoid redundant suggestions.
 
-Action: Create a dedicated process doc (e.g. process-insights.html) to log insights like this. Use it to track workflow habits, decision-making principles, and meta-level improvements.
+Action: Create a dedicated process doc (e.g. [process-insights.html](https://toshon-jennings.github.io/caps-cortex/process-insights.html)) to log insights like this. Use it to track workflow habits, decision-making principles, and meta-level improvements.
 
 ## Favicon Troubleshooting
 GitHub Pages may fail to display favicon.ico due to persistent caching. If the favicon is correctly placed and linked but still doesn’t appear, try appending a query string to force a fresh request:
