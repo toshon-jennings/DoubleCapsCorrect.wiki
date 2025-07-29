@@ -1,4 +1,4 @@
-## This section provides transparency into CAps’s integrity, origin, and download authenticity. Whether you're a cautious first-time user or a returning verifier, you’ll find methods, explanations, and tooling here.
+#### This section provides transparency into CAps’s integrity, origin, and download authenticity. Whether you're a cautious first-time user or a returning verifier, you’ll find methods, explanations, and tooling here.
 
 ### 📄 Quick Link
 - [Download and Verification Guide](https://toshon-jennings.github.io/DoubleCapsCorrect/verify.html)
@@ -11,7 +11,7 @@
 - Architecture clarifications (e.g. CAps showing up as 32-bit)
 
 ### 🔎 Why It Matters
-Verification protects you from tampered downloads, unsigned clones, and misrepresentation. It’s core to the CAps philosophy: trust-first, inspectable, and control-centric.
+Verification protects you from tampered downloads, unsigned clones, and misrepresentation. It’s core to the CAps™ philosophy: trust-first, inspectable, and control-centric.
 
 > ✳️ Want to reproduce a build or verify manually? Our guide walks through each step using publicly available tools.
 
