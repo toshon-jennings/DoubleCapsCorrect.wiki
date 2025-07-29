@@ -1,1 +1,1 @@
-## For all inquiries (including CAps™, Cert-Ready Technology Academy LLC, or collaboration), [Email Me](mailto:toshon.tech@gmail.com)
+## For all inquiries (including CAps™, Cert-Ready Technology Academy LLC, or collaboration), [email me](mailto:toshon.tech@gmail.com).
