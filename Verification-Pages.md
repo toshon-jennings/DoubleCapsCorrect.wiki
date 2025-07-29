@@ -8,7 +8,7 @@
 - CAps’s **public GPG key** and signature instructions
 - Guidance for using tools like **Kleopatra**, **Gpg4win**, or **PowerShell**
 - Notes on **false positives**, **antivirus flags**, and **browser warnings**
-- Architecture clarifications (e.g. CAps showing up as 32-bit)
+- Architecture clarifications (e.g. CAps™ showing up as 32-bit)
 
 ### 🔎 Why It Matters
 Verification protects you from tampered downloads, unsigned clones, and misrepresentation. It’s core to the CAps™ philosophy: trust-first, inspectable, and control-centric.
