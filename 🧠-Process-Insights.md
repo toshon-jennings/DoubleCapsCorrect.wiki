@@ -22,15 +22,19 @@ This small UX boost makes a big difference when working with 15+ tabs open acros
 GitHub Pages Path Pitfall
 If deploying from a repository not named username.github.io, all file URLs must include the repo name.
 
-✅ ```https://username.github.io/repo-name/your-file.html```
-❌ ```/your-file.html (unless inside username.github.io)```
+✅ ```https://username.github.io/repo-name/your-file.html```  
+
+❌ ```/your-file.html (unless inside username.github.io)```  
+
 Always verify repo-relative paths when accessing static files—especially after adding new documents or folders.
 
 ## External Nav Link Clarity
 If a nav item opens a domain outside the cockpit, it must include ```target="_blank"``` to preserve context ("comfy UX") and reduce user disorientation. That includes PDFs.
 
-✅ ```<a href="https://external.site" target="_blank">Wiki</a>``` (opens in new tab)
-❌ ```<a href="https://external.site">Wiki</a>``` (replaces cockpit tab)
+✅ ```<a href="https://external.site" target="_blank">Wiki</a>``` (opens in new tab)  
+
+❌ ```<a href="https://external.site">Wiki</a>``` (replaces cockpit tab)  
+
 Links like Wiki that redirect to external domains should be clearly marked or open in a new tab by default—especially if users haven't opted into leaving the cockpit.
 
 ## <title> Tag Symbol Behavior
@@ -38,8 +42,10 @@ While refining branding in page tabs, I noticed unexpected literal rendering whe
 
 Observation: Using ```<sup>&trade;</sup>``` inside the ```<title>``` caused the tab to display ```“<sup>™</sup>”``` rather than the intended symbol. Removing ```<sup>``` and using ```&trade;``` or the raw character rendered correctly.
 
-✅ ```<title>CAps™ Utility</title>``` (displays cleanly)
-❌ ```<title>CAps<sup>&trade;</sup></title>``` (renders tags as text)
+✅ ```<title>CAps™ Utility</title>``` (displays cleanly)  
+
+❌ ```<title>CAps<sup>&trade;</sup></title>``` (renders tags as text)  
+
 Reminder: HTML tags inside metadata blocks like ```<title>``` are treated as plain text. Superscript formatting only works in the visible page content.
 
 I guess I should have known that—but this is a reminder that you don't know what you don't know, and I've never tried to put a symbol in a ```<head>``` before.
@@ -49,8 +55,10 @@ Recommendation: Use ™ or ```&trade;``` directly in title or head metadata. Res
 ## Markdown Link Behavior — Visibility vs. Function
 Insight: GitHub Pages does not honor the ```{:target="_blank"}``` syntax in Markdown—rendering it as visible text rather than triggering new-tab behavior.
 
-✅ ```<a href="https://external.site" target="_blank" rel="noopener noreferrer">Wiki</a>``` (opens in new tab)
-❌ ```[Wiki](https://external.site){:target="_blank"}``` (renders as literal text)
+✅ ```<a href="https://external.site" target="_blank" rel="noopener noreferrer">Wiki</a>``` (opens in new tab)  
+
+❌ ```[Wiki](https://external.site){:target="_blank"}``` (renders as literal text)  
+
 Response: Pivoted to HTML-based ```<a>``` tags with ```target="_blank"``` and ```rel="noopener noreferrer"``` to maintain cockpit integrity and ensure external links open in new tabs.
 
 Rationale: Preserves user focus, prevents navigation disruptions, and reinforces cockpit trust by aligning behavior with user expectation. Also adds traceability to link behavior within the correction framework.
