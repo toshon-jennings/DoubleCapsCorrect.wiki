@@ -66,9 +66,12 @@ Rationale: Preserves user focus, prevents navigation disruptions, and reinforces
 ## Multi-Agent Workflow — Code Confidence Through Cross-Tool Use
 Insight: Instead of relying solely on the two Copilots, today’s workflow benefited from Claude Sonnet (noted for code clarity), a custom GPT with specialized markup fluency, and real-time previewing via CodePen—resulting in faster iteration and reduced rework.
 
-✅ Used Claude Sonnet for code-generation accuracy and structural clarity (until I lost access for several hours; I may invest in an upgraded subscription because that preview is *chef's kiss*)
-✅ Employed a custom GPT (Software Architect GPT by Vim Wickramasinghe) for cockpit-aligned markup and audit-language consistency (a major takeaway is that the Plus subscription is a necessary evil)
-✅ Verified behavior instantly through CodePen, preventing push-then-correct cycles
+✅ Used Claude Sonnet for code-generation accuracy and structural clarity (until I lost access for several hours; I may invest in an upgraded subscription because that preview is *chef's kiss*)  
+
+✅ Employed a custom GPT (Software Architect GPT by Vim Wickramasinghe) for cockpit-aligned markup and audit-language consistency (a major takeaway is that the Plus subscription is a necessary evil)  
+
+✅ Verified behavior instantly through CodePen, preventing push-then-correct cycles  
+
 Response: Continued to integrate select tools—beyond Copilot—to support code integrity, markup trust, and preview accuracy. Added CodePen to the arsenal for validating fidelity before committing changes.
 
 Rationale: Enhances confidence through visible outcomes, minimizes iteration churn, and maintains cockpit commitment to user-centered trust and correction-aligned markup. Highlights value in orchestrating AI tools for discrete strengths.
@@ -76,9 +79,12 @@ Rationale: Enhances confidence through visible outcomes, minimizes iteration chu
 ## Hands-on Coding — Leadership Through Independent Debugging
 Insight: Direct coding ability—especially during debugging—has been critical to keeping momentum. Rather than relying solely on AI-generated code, hands-on intervention allows faster iterations, contextual tweaks, and self-guided problem solving.
 
-✅ Used personal fluency to troubleshoot, patch, and refine code in real time
-✅ Reviewed and adjusted AI output with critical intent, avoiding blind implementation
-✅ Engaged multiple AI agents as collaborators—not instructors—while retaining control
+✅ Used personal fluency to troubleshoot, patch, and refine code in real time  
+
+✅ Reviewed and adjusted AI output with critical intent, avoiding blind implementation  
+
+✅ Engaged multiple AI agents as collaborators—not instructors—while retaining control  
+
 Response: Continued to prioritize active coding participation. Committed to always maintaining a live project that exercises and evolves coding skills, ensuring that AI integration supports—not replaces—development fluency.
 
 Rationale: Strengthens efficiency and autonomy. Preserves cockpit philosophy by elevating creator agency, reducing overdependence, and reinforcing the value of cross-verification. Coding remains a living muscle—best exercised through active contribution.
@@ -86,9 +92,12 @@ Rationale: Strengthens efficiency and autonomy. Preserves cockpit philosophy by 
 ## Version Control Backbone — Trust and Traceability Through Git & GitHub
 Insight: Git and GitHub are foundational tools for cockpit reliability. Their version control capabilities empower iterative development, trackable milestones, and recovery after missteps—like staging the wrong file or refining documentation over time.
 
-✅ Used git restore --staged and selective git add to course-correct without friction
-✅ Maintained clean audit trails through commit logs and descriptive milestone entries
-✅ Leveraged GitHub visibility for external contributions and cockpit trust scaffolding
+✅ Used git restore --staged and selective git add to course-correct without friction  
+
+✅ Maintained clean audit trails through commit logs and descriptive milestone entries  
+
+✅ Leveraged GitHub visibility for external contributions and cockpit trust scaffolding  
+
 Response: Reaffirmed the centrality of Git/GitHub to cockpit correction, visibility, and resilience. Logged version control interactions as meaningful process events—not just behind-the-scenes plumbing (although many events are, in fact, behind the scenes plumbing).
 
 Rationale: Enables process integrity, reduces anxiety around mistakes, and elevates documentation as a living, revisable artifact. Git isn’t just a technical requirement—it’s an invaluable trust mechanism.
