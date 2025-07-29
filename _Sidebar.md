@@ -1,6 +1,6 @@
 ## 🧭 Sidebar 
 
-###(Also, see Wiki Pages above)
+### For more, see Wiki Pages above
 
 - 🏠 [[Home]]
 - 🧰 [[About CAps]]
