@@ -9,7 +9,7 @@ Action: Create a dedicated process doc (e.g. [process-insights.html](https://tos
 GitHub Pages may fail to display favicon.ico due to persistent caching. If the favicon is correctly placed and linked but still doesn’t appear, try appending a query string to force a fresh request:
 
 ```<link rel="icon" href="favicon.ico?" type="image/x-icon">```
-This technique prompts browsers to bypass stale cache and re-fetch the favicon. Verified in live deployment (DoubleCapsCorrect, 2025-07-25). S_ource: [Stack Overflow Workaround](https://stackoverflow.com/questions/46163065/github-pages-website-favicon-not-showing)_
+This technique prompts browsers to bypass stale cache and re-fetch the favicon. Verified in live deployment (DoubleCapsCorrect, 2025-07-25). _Source: [Stack Overflow Workaround](https://stackoverflow.com/questions/46163065/github-pages-website-favicon-not-showing)_
 
 More importantly, this is a reminder to take advantage of everyday resources like Google, which led me to Stack Overflow—success in the first hit of the first search.
 
