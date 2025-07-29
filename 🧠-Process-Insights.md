@@ -50,7 +50,7 @@ Reminder: HTML tags inside metadata blocks like ```<title>``` are treated as pla
 
 I guess I should have known that—but this is a reminder that you don't know what you don't know, and I've never tried to put a symbol in a ```<head>``` before.
 
-Recommendation: Use ™ or ```&trade;``` directly in title or head metadata. Reserve ```<sup>``` for inline body text branding only.
+**Recommendation:** Use ™ or ```&trade;``` directly in title or head metadata. Reserve ```<sup>``` for inline body text branding only.
 
 ## Markdown Link Behavior — Visibility vs. Function
 Insight: GitHub Pages does not honor the ```{:target="_blank"}``` syntax in Markdown—rendering it as visible text rather than triggering new-tab behavior.
@@ -59,9 +59,9 @@ Insight: GitHub Pages does not honor the ```{:target="_blank"}``` syntax in Mark
 
 ❌ ```[Wiki](https://external.site){:target="_blank"}``` (renders as literal text)  
 
-Response: Pivoted to HTML-based ```<a>``` tags with ```target="_blank"``` and ```rel="noopener noreferrer"``` to maintain cockpit integrity and ensure external links open in new tabs.
+**Response:** Pivoted to HTML-based ```<a>``` tags with ```target="_blank"``` and ```rel="noopener noreferrer"``` to maintain cockpit integrity and ensure external links open in new tabs.
 
-Rationale: Preserves user focus, prevents navigation disruptions, and reinforces cockpit trust by aligning behavior with user expectation. Also adds traceability to link behavior within the correction framework.
+**Rationale:** Preserves user focus, prevents navigation disruptions, and reinforces cockpit trust by aligning behavior with user expectation. Also adds traceability to link behavior within the correction framework.
 
 ## Multi-Agent Workflow — Code Confidence Through Cross-Tool Use
 Insight: Instead of relying solely on the two Copilots, today’s workflow benefited from Claude Sonnet (noted for code clarity), a custom GPT with specialized markup fluency, and real-time previewing via CodePen—resulting in faster iteration and reduced rework.
@@ -72,9 +72,9 @@ Insight: Instead of relying solely on the two Copilots, today’s workflow benef
 
 ✅ Verified behavior instantly through CodePen, preventing push-then-correct cycles  
 
-Response: Continued to integrate select tools—beyond Copilot—to support code integrity, markup trust, and preview accuracy. Added CodePen to the arsenal for validating fidelity before committing changes.
+**Response:** Continued to integrate select tools—beyond Copilot—to support code integrity, markup trust, and preview accuracy. Added CodePen to the arsenal for validating fidelity before committing changes.
 
-Rationale: Enhances confidence through visible outcomes, minimizes iteration churn, and maintains cockpit commitment to user-centered trust and correction-aligned markup. Highlights value in orchestrating AI tools for discrete strengths.
+**Rationale:** Enhances confidence through visible outcomes, minimizes iteration churn, and maintains cockpit commitment to user-centered trust and correction-aligned markup. Highlights value in orchestrating AI tools for discrete strengths.
 
 ## Hands-on Coding — Leadership Through Independent Debugging
 Insight: Direct coding ability—especially during debugging—has been critical to keeping momentum. Rather than relying solely on AI-generated code, hands-on intervention allows faster iterations, contextual tweaks, and self-guided problem solving.
@@ -85,9 +85,9 @@ Insight: Direct coding ability—especially during debugging—has been critical
 
 ✅ Engaged multiple AI agents as collaborators—not instructors—while retaining control  
 
-Response: Continued to prioritize active coding participation. Committed to always maintaining a live project that exercises and evolves coding skills, ensuring that AI integration supports—not replaces—development fluency.
+**Response:** Continued to prioritize active coding participation. Committed to always maintaining a live project that exercises and evolves coding skills, ensuring that AI integration supports—not replaces—development fluency.
 
-Rationale: Strengthens efficiency and autonomy. Preserves cockpit philosophy by elevating creator agency, reducing overdependence, and reinforcing the value of cross-verification. Coding remains a living muscle—best exercised through active contribution.
+**Rationale:** Strengthens efficiency and autonomy. Preserves cockpit philosophy by elevating creator agency, reducing overdependence, and reinforcing the value of cross-verification. Coding remains a living muscle—best exercised through active contribution.
 
 ## Version Control Backbone — Trust and Traceability Through Git & GitHub
 Insight: Git and GitHub are foundational tools for cockpit reliability. Their version control capabilities empower iterative development, trackable milestones, and recovery after missteps—like staging the wrong file or refining documentation over time.
@@ -98,6 +98,6 @@ Insight: Git and GitHub are foundational tools for cockpit reliability. Their ve
 
 ✅ Leveraged GitHub visibility for external contributions and cockpit trust scaffolding  
 
-Response: Reaffirmed the centrality of Git/GitHub to cockpit correction, visibility, and resilience. Logged version control interactions as meaningful process events—not just behind-the-scenes plumbing (although many events are, in fact, behind the scenes plumbing).
+**Response:** Reaffirmed the centrality of Git/GitHub to cockpit correction, visibility, and resilience. Logged version control interactions as meaningful process events—not just behind-the-scenes plumbing (although many events are, in fact, behind the scenes plumbing).
 
-Rationale: Enables process integrity, reduces anxiety around mistakes, and elevates documentation as a living, revisable artifact. Git isn’t just a technical requirement—it’s an invaluable trust mechanism.
+**Rationale:** Enables process integrity, reduces anxiety around mistakes, and elevates documentation as a living, revisable artifact. Git isn’t just a technical requirement—it’s an invaluable trust mechanism.
