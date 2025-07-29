@@ -1,4 +1,4 @@
-## 🧭 Cockpit Sidebar
+## 🧭 Sidebar (Also, see Wiki Pages above)
 
 - 🏠 [[Home]]
 - 🧰 [[About CAps]]
