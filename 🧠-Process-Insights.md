@@ -8,8 +8,8 @@ Action: Create a dedicated process doc (e.g. process-insights.html) to log insig
 ## Favicon Troubleshooting
 GitHub Pages may fail to display favicon.ico due to persistent caching. If the favicon is correctly placed and linked but still doesn’t appear, try appending a query string to force a fresh request:
 
-<link rel="icon" href="favicon.ico?" type="image/x-icon">
-This technique prompts browsers to bypass stale cache and re-fetch the favicon. Verified in live deployment (DoubleCapsCorrect, 2025-07-25). Source: Stack Overflow workaround
+```<link rel="icon" href="favicon.ico?" type="image/x-icon">```
+This technique prompts browsers to bypass stale cache and re-fetch the favicon. Verified in live deployment (DoubleCapsCorrect, 2025-07-25). Source: [Stack Overflow Workaround](https://stackoverflow.com/questions/46163065/github-pages-website-favicon-not-showing)
 
 More importantly, this is a reminder to take advantage of everyday resources like Google, which led me to Stack Overflow—success in the first hit of the first search.
 
@@ -22,36 +22,36 @@ This small UX boost makes a big difference when working with 15+ tabs open acros
 GitHub Pages Path Pitfall
 If deploying from a repository not named username.github.io, all file URLs must include the repo name.
 
-✅ https://username.github.io/repo-name/your-file.html
-❌ /your-file.html (unless inside username.github.io)
+✅ ```https://username.github.io/repo-name/your-file.html```
+❌ ```/your-file.html (unless inside username.github.io)```
 Always verify repo-relative paths when accessing static files—especially after adding new documents or folders.
 
 ## External Nav Link Clarity
-If a nav item opens a domain outside the cockpit, it must include target="_blank" to preserve context ("comfy UX") and reduce user disorientation. That includes PDFs.
+If a nav item opens a domain outside the cockpit, it must include ```target="_blank"``` to preserve context ("comfy UX") and reduce user disorientation. That includes PDFs.
 
-✅ <a href="https://external.site" target="_blank">Wiki</a> (opens in new tab)
-❌ <a href="https://external.site">Wiki</a> (replaces cockpit tab)
+✅ ```<a href="https://external.site" target="_blank">Wiki</a>``` (opens in new tab)
+❌ ```<a href="https://external.site">Wiki</a>``` (replaces cockpit tab)
 Links like Wiki that redirect to external domains should be clearly marked or open in a new tab by default—especially if users haven't opted into leaving the cockpit.
 
 ## <title> Tag Symbol Behavior
-While refining branding in page tabs, I noticed unexpected literal rendering when trying to superscript a trademark symbol inside the <title> block.
+While refining branding in page tabs, I noticed unexpected literal rendering when trying to superscript a trademark symbol inside the ```<title>``` block.
 
-Observation: Using <sup>&trade;</sup> inside the <title> caused the tab to display “<sup>™</sup>” rather than the intended symbol. Removing <sup> and using &trade; or the raw character rendered correctly.
+Observation: Using ```<sup>&trade;</sup>``` inside the ```<title>``` caused the tab to display ```“<sup>™</sup>”``` rather than the intended symbol. Removing ```<sup>``` and using ```&trade;``` or the raw character rendered correctly.
 
-✅ <title>CAps™ Utility</title> (displays cleanly)
-❌ <title>CAps<sup>&trade;</sup></title> (renders tags as text)
-Reminder: HTML tags inside metadata blocks like <title> are treated as plain text. Superscript formatting only works in the visible page content.
+✅ ```<title>CAps™ Utility</title>``` (displays cleanly)
+❌ ```<title>CAps<sup>&trade;</sup></title>``` (renders tags as text)
+Reminder: HTML tags inside metadata blocks like ```<title>``` are treated as plain text. Superscript formatting only works in the visible page content.
 
-I guess I should have known that—but this is a reminder that you don't know what you don't know, and I've never tried to put a symbol in a <head> before.
+I guess I should have known that—but this is a reminder that you don't know what you don't know, and I've never tried to put a symbol in a ```<head>``` before.
 
-Recommendation: Use ™ or &trade; directly in title or head metadata. Reserve <sup> for inline body text branding only.
+Recommendation: Use ™ or ```&trade;``` directly in title or head metadata. Reserve ```<sup>``` for inline body text branding only.
 
 ## Markdown Link Behavior — Visibility vs. Function
-Insight: GitHub Pages does not honor the {:target="_blank"} syntax in Markdown—rendering it as visible text rather than triggering new-tab behavior.
+Insight: GitHub Pages does not honor the ```{:target="_blank"}``` syntax in Markdown—rendering it as visible text rather than triggering new-tab behavior.
 
-✅ <a href="https://external.site" target="_blank" rel="noopener noreferrer">Wiki</a> (opens in new tab)
-❌ [Wiki](https://external.site){:target="_blank"} (renders as literal text)
-Response: Pivoted to HTML-based <a> tags with target="_blank" and rel="noopener noreferrer" to maintain cockpit integrity and ensure external links open in new tabs.
+✅ ```<a href="https://external.site" target="_blank" rel="noopener noreferrer">Wiki</a>``` (opens in new tab)
+❌ ```[Wiki](https://external.site){:target="_blank"}``` (renders as literal text)
+Response: Pivoted to HTML-based ```<a>``` tags with ```target="_blank"``` and ```rel="noopener noreferrer"``` to maintain cockpit integrity and ensure external links open in new tabs.
 
 Rationale: Preserves user focus, prevents navigation disruptions, and reinforces cockpit trust by aligning behavior with user expectation. Also adds traceability to link behavior within the correction framework.
 
@@ -61,7 +61,7 @@ Insight: Instead of relying solely on the two Copilots, today’s workflow benef
 ✅ Used Claude Sonnet for code-generation accuracy and structural clarity (until I lost access for several hours; I may invest in an upgraded subscription because that preview is *chef's kiss*)
 ✅ Employed a custom GPT (Software Architect GPT by Vim Wickramasinghe) for cockpit-aligned markup and audit-language consistency (a major takeaway is that the Plus subscription is a necessary evil)
 ✅ Verified behavior instantly through CodePen, preventing push-then-correct cycles
-Response: Continued to integrate select tools—beyond Copilot—to support code integrity, markup trust, and preview accuracy. Added CodePen to the cockpit arsenal for validating behavioral fidelity before committing changes.
+Response: Continued to integrate select tools—beyond Copilot—to support code integrity, markup trust, and preview accuracy. Added CodePen to the arsenal for validating fidelity before committing changes.
 
 Rationale: Enhances confidence through visible outcomes, minimizes iteration churn, and maintains cockpit commitment to user-centered trust and correction-aligned markup. Highlights value in orchestrating AI tools for discrete strengths.
 
