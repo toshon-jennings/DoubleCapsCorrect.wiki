@@ -1,5 +1,5 @@
 [Skip to main text](#gnu-affero-general-public-license)  
-**Free Software Supporter:** your-email@example.com  
+**Free Software Supporter:** toshon.tech@gmail.com  
 **Sign up:** [JOIN THE FSF](https://fsf.org/join)  
 
 ![GNU head][gnu-head]  
