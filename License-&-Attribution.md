@@ -2,7 +2,6 @@
 **Free Software Supporter:** toshon.tech@gmail.com  
 **Sign up:** [JOIN THE FSF](https://fsf.org/join)  
 
-![GNU head][gnu-head]  
 **GNU Operating System**  
 _Supported by the Free Software Foundation_  
 
