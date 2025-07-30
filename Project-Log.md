@@ -53,4 +53,5 @@
 
 🗓️ 2025-07-24 — Trust-first automation strategies explored
 
-### 💡 Copilot Note: This log is co-authored in real time with Microsoft Copilot, acting as a markup scribe, staging engine, and process witness. All entries reflect user-initiated decisions and live collaboration.
+***
+💡 **Copilot Note:** This log is co-authored in real time with Microsoft Copilot, acting as a markup scribe, staging engine, and process witness. All entries reflect user-initiated decisions and live collaboration.
