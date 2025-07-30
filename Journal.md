@@ -1,18 +1,18 @@
-**7-29-2025**
+## **7-29-2025**
 I wish I had thought of this when I began this project, but such is life. I am nearly a week into this random project which has become my main online base of operations.
 
 While Project Log and CAps-Cortex Home capture a sort of running trail that is much more wieldy than looking through commits, and Process Insights captures a lot of what may have ended up here had I not done that first (and I'm glad I did), there are a lot of other thoughts that I want to keep track of, and which might be helpful to someone on this project, a branch, or some other endeavor entirely.
 
 I've been looking for a reason to write every day; this will suffice.
 
-## How It Started
+### How It Started
 I created CAps because I type fast and I have a bad habit of holding the Shift key a beat too long. That means I end up with lots of "double-caps." I always have to drag the mouse away from productive work to correct this mistake that my brain just won't seem to resolve. After I ran out of patience with the issue, I wrote a PowerShell script that acted on the applications I was most concerned about at the time (Word and LibreOffice). I don't think I even tested it anywhere else. Thus, I continued to suffer in the browser and every other platform.
 
 I lost touch with the script. I remembered it again one day when I was being annoyed with my unresolved habit, and decided to have a random conversation with Microsoft Copilot about it. At the end of that conversation, I decided to use AutoHotkeys to whip up a new version. It worked well after some tweaking, and I decided to upload it to GitHub for safekeeping (and to get some actual use out of this account). 
 
 After about a day of use, I decided to retool "CAps" as I was now calling with some sort of thoughtful branding and planning. I began to think of ways I could build on CAps, feature-by-feature. Also, I _really_ wanted to lean into security, which is part of the DNA of myself as a tech "brand."
 
-## How It's Going
+### How It's Going
 I started with two pages—CAps Homepage (where you download the app), and Download and Verification Guide, which explains how to verify the authenticity and integrity of CAps. Not long into the project, I realized I needed to keep a log. I didn't want to lose a lot of time organizing notes, and I wanted to centralize them. I saw myself going back to the CAps "website" for a To Do list, and I decided that I would write the page (CAps-Context Home). Immediately, I included Project Log, although I was already about three or four days in. I pieced the past few days together the best I could, and began using Copilot to keep track of my Do Now and Future Lists. Suddenly, this GitHub repo had become a cockpit with Copilot along for the ride.
 
 The changes over the past few days have been fast and furious; I can't keep track of them all. This journal will help, though.
