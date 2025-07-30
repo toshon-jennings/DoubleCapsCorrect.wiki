@@ -3,7 +3,7 @@
 ### For more, see Wiki Pages above
 
 - 🏠 [[Home]]
-- 🧰 [[About CAps]]
+- 🧰 [[About CAps™]]
 - 🧬 [[About Cert-Ready Technology Academy, LLC]]
 - 📜 [[Project Log]]
 - ❓ [[FAQ]]
