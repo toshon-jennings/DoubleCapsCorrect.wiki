@@ -31,8 +31,6 @@ _Supported by the Free Software Foundation_
 
 # GNU Affero General Public License (AGPL)  
 
-![AGPLv3 Logo][agplv3-logo]  
-
 ## Quick Links
 
 - [Why the Affero GPL](#why-the-affero-gpl)  
