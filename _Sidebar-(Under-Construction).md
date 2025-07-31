@@ -5,6 +5,7 @@
 - 🏠 [[Home]]
 - 🧰 [[About CAps™]]
 - 🧬 [[About Cert-Ready Tech Academy]]
+  - 🛣️ [[Certification Pathways]]
 - 📜 [[Project Log]]
 - ❓ [[FAQ]]
 - 📨 [[Contact]]
