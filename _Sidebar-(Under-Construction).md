@@ -4,7 +4,7 @@
 
 - 🏠 [[Home]]
 - 🧰 [[About CAps™]]
-- 🧬 [[About Cert-Ready Technology Academy, LLC]]
+- 🧬 [[About Cert-Ready Tech Academy]]
 - 📜 [[Project Log]]
 - ❓ [[FAQ]]
 - 📨 [[Contact]]
