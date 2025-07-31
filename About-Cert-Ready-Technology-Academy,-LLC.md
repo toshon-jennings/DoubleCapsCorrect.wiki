@@ -3,6 +3,9 @@ I founded CRTA to expand access to tech careers for middle and high school stude
 
 **Our goal: plant the seeds of tomorrow's tech field today.**
 
+## FutureReady@TCS
 
-# FutureReady@TCS
-<div style="position:relative;padding-top:max(60%,324px);width:100%;height:0;"><iframe style="position:absolute;border:none;width:100%;height:100%;left:0;top:0;" src="https://online.fliphtml5.com/City-Lights/ynot/"  seamless="seamless" scrolling="no" frameborder="0" allowtransparency="true" allowfullscreen="true" ></iframe></div>
+Explore the interactive version here:  
+👉 [Open Flipbook](https://online.fliphtml5.com/City-Lights/ynot/)
+
+> Flipbook opens in a new tab. Optimized for mobile and widescreen.
