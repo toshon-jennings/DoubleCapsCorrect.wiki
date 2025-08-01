@@ -8,6 +8,9 @@ _Supported by the Free Software Foundation_
 🔍 [Search www.gnu.org](https://www.gnu.org) • 🌐 [Other languages](https://www.gnu.org/licenses/agpl-3.0.html#translations)  
 
 ---
+<a href="https://www.gnu.org/gnu/whats-gnu.html" target="_blank" rel="noopener noreferrer">
+  [About GNU](https://www.gnu.org/gnu/whats-gnu.html)
+</a>
 
 # Navigation
 
