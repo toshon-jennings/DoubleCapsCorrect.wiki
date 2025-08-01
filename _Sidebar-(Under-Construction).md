@@ -16,7 +16,6 @@
 - 🎓 [[First-Time Setup]]
 - ⌨️ [[Keyboard Shortcuts]]
 - 🧠 [[Glossary / Concepts]]
-  - 🛣️ [[Certification Pathways]]
 
 ### 🛠️ Stewardship
 
