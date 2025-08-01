@@ -9,7 +9,7 @@ _Supported by the Free Software Foundation_
 
 ---
 
-## Navigation
+# Navigation
 
 - [ABOUT GNU](https://www.gnu.org/gnu/whats-gnu.html)  
 - [PHILOSOPHY](https://www.gnu.org/philosophy/)  
