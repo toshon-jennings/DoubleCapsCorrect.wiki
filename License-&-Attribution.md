@@ -14,8 +14,7 @@ _Supported by the Free Software Foundation_
 - <a href="https://www.gnu.org/gnu/whats-gnu.html" target="_blank" rel="noopener noreferrer">ABOUT GNU</a>  
 - <a href="https://www.gnu.org/philosophy/" target="_blank" rel="noopener noreferrer">PHILOSOPHY</a>
 - <a href="https://www.gnu.org/licenses/" target="_blank" rel="noopener noreferrer">LICENSES</a> 
-- <a href="https://www.gnu.org/licenses/licenses.html#Education" target="_blank" rel="noopener noreferrer">EDUCATION</a>  
-- []()  
+- <a href="https://www.gnu.org/licenses/licenses.html#Education" target="_blank" rel="noopener noreferrer">EDUCATION</a>   
 - [SOFTWARE](https://www.gnu.org/software/)  
 - [DISTROS](https://www.gnu.org/distros/)  
 - [DOCS](https://www.gnu.org/doc/)  
