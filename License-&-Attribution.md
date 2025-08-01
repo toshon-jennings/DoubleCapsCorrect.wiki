@@ -8,15 +8,14 @@ _Supported by the Free Software Foundation_
 🔍 [Search www.gnu.org](https://www.gnu.org) • 🌐 [Other languages](https://www.gnu.org/licenses/agpl-3.0.html#translations)  
 
 ---
-<a href="https://www.gnu.org/gnu/whats-gnu.html" target="_blank" rel="noopener noreferrer">About GNU
-</a>
 
 # Navigation
 
-- [ABOUT GNU](https://www.gnu.org/gnu/whats-gnu.html)  
-- [PHILOSOPHY](https://www.gnu.org/philosophy/)  
-- [LICENSES](https://www.gnu.org/licenses/)  
-- [EDUCATION](https://www.gnu.org/licenses/licenses.html#Education)  
+- <a href="https://www.gnu.org/gnu/whats-gnu.html" target="_blank" rel="noopener noreferrer">ABOUT GNU</a>  
+- <a href="https://www.gnu.org/philosophy/" target="_blank" rel="noopener noreferrer">PHILOSOPHY</a>
+- <a href="https://www.gnu.org/licenses/" target="_blank" rel="noopener noreferrer">LICENSES</a> 
+- <a href="https://www.gnu.org/licenses/licenses.html#Education" target="_blank" rel="noopener noreferrer">EDUCATION</a>  
+- []()  
 - [SOFTWARE](https://www.gnu.org/software/)  
 - [DISTROS](https://www.gnu.org/distros/)  
 - [DOCS](https://www.gnu.org/doc/)  
