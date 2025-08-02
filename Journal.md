@@ -18,7 +18,14 @@ I started with two pages—CAps Homepage (where you download the app), and Downl
 The changes over the past few days have been fast and furious; I can't keep track of them all. This journal will help, though.
 
 ***
+## **8-02-2025**
+I'm not even gonna lie here; I forgot I was keeping this journal. There have been several updates in the past few days, but  I don't know where to begin with it. I'm not sure I recall it all.
 
+I had to invest in a Claude subscription today. Sonnet 4 has been such a boon that I can no longer ignore the benefits. 
+
+Random Note: I had a wonderful interaction today. There was a little boy of 4 named Nasir who went to work with his dad today at the neighborhood shoe repair shop. As I was waking down the street he pointed at me in the way that I point to people and said, "You're cool. And you're handsome." I struck up a conversation with him and the shopkeeper, and went inside to meet his dad. It made my day and I won't soon forget it.
+
+***
 
 
  
