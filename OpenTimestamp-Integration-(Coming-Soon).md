@@ -1,4 +1,4 @@
-## Overview  
+## 🕰️ Overview  
 We're preparing to integrate [OpenTimestamps](https://opentimestamps.org/) as a trust-preserving timestamp mechanism for cockpit assets. This will allow tamper-proof anchoring of milestone logs, user-facing edits, and provenance surfaces—without revealing content or committing to third-party storage.
 
 ## Intent  
