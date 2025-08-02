@@ -23,7 +23,7 @@ I'm not even gonna lie here; I forgot I was keeping this journal. There have bee
 
 I had to invest in a Claude subscription today. Sonnet 4 has been such a boon that I can no longer ignore the benefits. 
 
-Random Note: I had a wonderful interaction today. There was a little boy of 4 named Nasir who went to work with his dad today at the neighborhood shoe repair shop. As I was waking down the street he pointed at me in the way that I point to people and said, "You're cool. And you're handsome." I struck up a conversation with him and the shopkeeper, and went inside to meet his dad. It made my day and I won't soon forget it.
+**Random Note:** I had a wonderful interaction today. There was a little boy of 4 named Nasir who went to work with his dad today at the neighborhood shoe repair shop. As I was waking down the street he pointed at me in the way that I point to people and said, "You're cool. And you're handsome." I struck up a conversation with him and the shopkeeper, and went inside to meet his dad. It made my day and I won't soon forget it.
 
 ***
 
