@@ -3,6 +3,7 @@
 <div>
 <h3>Immediate, actionable tasks for CAps™ v2.1.1 and caps-cortex refinement</h3>
 <p>🟨 → Not started | 🕓 → Waiting / Scheduled | 🚧 → Setup in progress | 🛠️ → In progress | 🧪 → Experimental / Testing</p>
+<hr>
 <ul>
 <li>✅ → Completed</li>
 <li>✅ Finalize and audit CAps v2.1.1 ZIP bundle</li>
@@ -25,12 +26,10 @@
 <li>🟨 Create persistent wayfinder @ all PDFs that originate @ CAps website</li>
 </ul></div></section>
 
+***
 
-
-
-
-🌱 Future List
-Exploratory ideas and long-range aspirations
+## 🌱 Future List
+<h3>Exploratory ideas and long-range aspirations</h3>
 🔐 Trust Layer plugin: SHA256, GPG, OpenTimestamps
 🧩 Exceptions panel, auto-fix dictionary, personalization UI
 🧰 JSON rule storage and structured export formats
@@ -40,4 +39,5 @@ Exploratory ideas and long-range aspirations
 🧱 Visual onboarding flow: "How do I launch CAps?"
 🧭 ToolTip and onboarding flow: "On launch, guide users with ToolTip and intro overlay" — from initial Verify_Hashes_2.1.1.txt, not yet implemented
 ⚙️ GitHub Apps audit: "Explore label/milestone automation, webhook clarity, and cockpit-native integration" — from Future List sketch, not yet implemented
-Context: Aligns with Toshon's cockpit philosophy—transparent tooling, zero overwrite, and additive integration.
+
+**Context:** Aligns with Toshon's cockpit philosophy—transparent tooling, zero overwrite, and additive integration.
