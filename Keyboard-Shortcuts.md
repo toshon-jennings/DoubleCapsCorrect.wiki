@@ -1,6 +1,6 @@
 ## Fix double-caps
 
-`Win + \``
+<code>Win + `</code>
 
 ***
 
