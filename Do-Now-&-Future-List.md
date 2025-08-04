@@ -2,6 +2,7 @@
 <section>
 <div>
 <h3>Immediate, actionable tasks for CAps™ v2.1.1 and caps-cortex refinement</h3>
+
 | Status Icon | Meaning                  |
 |-------------|--------------------------|
 | 🟨          | Not started              |
