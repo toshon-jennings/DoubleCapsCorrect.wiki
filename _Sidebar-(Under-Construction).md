@@ -32,6 +32,6 @@
 
 ### ⏳ Future / Sandbox
 
-- 📌 [[Do Now / Future List]]
+- 📌 [[Do Now & Future Lists]]
 - 🧩 [[Open Questions]]
 - 🧪 [[WIP Drafts / Unmerged Notes]]
