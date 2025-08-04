@@ -14,7 +14,7 @@
 ### 🧠 Learning
 
 - 🎓 [[First-Time Setup]]
-- ⌨️ [[Keyboard Shortcuts]]
+- ⌨️ [[CAps™ Keyboard Shortcuts]]
 - 🧠 [[Glossary / Concepts]]
 
 ### 🛠️ Stewardship
