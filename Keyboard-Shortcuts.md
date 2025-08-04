@@ -1,6 +1,8 @@
 ## Fix double-caps
 
-```Win + ````
+`Win + \``
+
+***
 
 ## Open About
 
