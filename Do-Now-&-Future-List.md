@@ -2,10 +2,9 @@
 <section>
 <div>
 <h3>Immediate, actionable tasks for CAps™ v2.1.1 and caps-cortex refinement</h3>
-<p>🟨 → Not started | 🕓 → Waiting / Scheduled | 🚧 → Setup in progress | 🛠️ → In progress | 🧪 → Experimental / Testing</p>
+<p>🟨 → Not started | 🕓 → Waiting / Scheduled | 🚧 → Setup in progress | 🛠️ → In progress | 🧪 → Experimental / Testing | ✅ → Completed</p>
 <hr>
 <ul>
-<li>✅ → Completed</li>
 <li>✅ Finalize and audit CAps v2.1.1 ZIP bundle</li>
 <li>✅ Add custom footers to homepage and trust pages</li>
 <li>✅ Add FAQ entries</li>
