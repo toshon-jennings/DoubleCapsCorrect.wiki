@@ -1,0 +1,43 @@
+## ✅ Do Now List
+<section>
+<div>
+<h3>Immediate, actionable tasks for CAps™ v2.1.1 and caps-cortex refinement</h3>
+<p>🟨 → Not started | 🕓 → Waiting / Scheduled | 🚧 → Setup in progress | 🛠️ → In progress | 🧪 → Experimental / Testing</p>
+<ul>
+<li>✅ → Completed</li>
+<li>✅ Finalize and audit CAps v2.1.1 ZIP bundle</li>
+<li>✅ Add custom footers to homepage and trust pages</li>
+<li>✅ Add FAQ entries</li>
+<li>✅️ Polish verify.html trust guide and link it from homepage and Wiki</li>
+<li>✅️ Mirror FAQ entries to homepage</li>
+<li>✅️ Draft Wiki page: Verification Tools & Setup</li>
+<li>✅️ Draft Wiki page: OpenTimestamp Integration (Coming Soon)</li>
+<li>✅️ Dark Mode support for verify.html, CAps-Cortex, About, Quick View résumé, and Wiki Index</li>
+<li>🛠️ Expand CAps Wiki (first pages complete)</li>
+<li>🛠️ Draft Wiki page: FAQ & Troubleshooting</li>
+<li>🛠️ Draft Cockpit Sidebar pages @ Wiki</li>
+<li>🚧 Stage onboarding copy for new CAps users</li>
+<li>🕓 Draft Wiki page: Release Anatomy & Asset Breakdown</li>
+<li>🕓 Draft Wiki page: CAps Philosophy & Stewardship</li>
+<li>🟨 Update external links to open in new tabs</li>
+<li>🟨 Finalize markdown styling rules</li>
+<li>🟨 Sketch multi-Copilot handoff protocol: Define a fault-tolerant workflow pairing GitHub Copilot (solution synthesis) with Microsoft Copilot</li> (markup, parity, polish). Includes role boundaries, escalation logic, and fallback strategies. Insight from July 27 session; defer for later mapping</li>
+<li>🟨 Create persistent wayfinder @ all PDFs that originate @ CAps website</li>
+</ul></div></section>
+
+
+
+
+
+🌱 Future List
+Exploratory ideas and long-range aspirations
+🔐 Trust Layer plugin: SHA256, GPG, OpenTimestamps
+🧩 Exceptions panel, auto-fix dictionary, personalization UI
+🧰 JSON rule storage and structured export formats
+📦 GitHub Packages for signed CAps distribution
+🧪 OpenTimestamp support for tamper-proof dating
+🧼 Markdown-driven automation for FAQ and task updates
+🧱 Visual onboarding flow: "How do I launch CAps?"
+🧭 ToolTip and onboarding flow: "On launch, guide users with ToolTip and intro overlay" — from initial Verify_Hashes_2.1.1.txt, not yet implemented
+⚙️ GitHub Apps audit: "Explore label/milestone automation, webhook clarity, and cockpit-native integration" — from Future List sketch, not yet implemented
+Context: Aligns with Toshon's cockpit philosophy—transparent tooling, zero overwrite, and additive integration.
