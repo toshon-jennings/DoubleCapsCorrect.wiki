@@ -30,14 +30,15 @@
 
 ## 🌱 Future List
 <h3>Exploratory ideas and long-range aspirations</h3>
-🔐 Trust Layer plugin: SHA256, GPG, OpenTimestamps
-🧩 Exceptions panel, auto-fix dictionary, personalization UI
-🧰 JSON rule storage and structured export formats
-📦 GitHub Packages for signed CAps distribution
-🧪 OpenTimestamp support for tamper-proof dating
-🧼 Markdown-driven automation for FAQ and task updates
-🧱 Visual onboarding flow: "How do I launch CAps?"
-🧭 ToolTip and onboarding flow: "On launch, guide users with ToolTip and intro overlay" — from initial Verify_Hashes_2.1.1.txt, not yet implemented
-⚙️ GitHub Apps audit: "Explore label/milestone automation, webhook clarity, and cockpit-native integration" — from Future List sketch, not yet implemented
+<ul>
+<li>🔐 Trust Layer plugin: SHA256, GPG, OpenTimestamps</li>
+<li>🧩 Exceptions panel, auto-fix dictionary, personalization UI</li>
+<li>🧰 JSON rule storage and structured export formats</li>
+<li>📦 GitHub Packages for signed CAps distribution</li>
+<li>🧪 OpenTimestamp support for tamper-proof dating</li>
+<li>🧼 Markdown-driven automation for FAQ and task updates</li>
+<li>🧱 Visual onboarding flow: "How do I launch CAps?"</li>
+<li>🧭 ToolTip and onboarding flow: "On launch, guide users with ToolTip and intro overlay" — from initial Verify_Hashes_2.1.1.txt, not yet implemented</li>
+<li>⚙️ GitHub Apps audit: "Explore label/milestone automation, webhook clarity, and cockpit-native integration" — from Future List sketch, not yet implemented</li>
 
 **Context:** Aligns with Toshon's cockpit philosophy—transparent tooling, zero overwrite, and additive integration.
