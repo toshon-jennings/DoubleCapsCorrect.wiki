@@ -1,4 +1,4 @@
-## 🧭 Sidebar 
+## Sidebar 
 
 ### For more, see Wiki Pages above
 
