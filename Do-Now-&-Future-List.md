@@ -29,7 +29,7 @@
 <li>🕓 Draft Wiki page: CAps Philosophy & Stewardship</li>
 <li>🟨 Update external links to open in new tabs</li>
 <li>🟨 Finalize markdown styling rules</li>
-<li>🟨 Sketch multi-Copilot handoff protocol: Define a fault-tolerant workflow pairing GitHub Copilot (solution synthesis) with Microsoft Copilot</li> (markup, parity, polish). Includes role boundaries, escalation logic, and fallback strategies. Insight from July 27 session; defer for later mapping</li>
+<li>🟨 Sketch multi-Copilot handoff protocol: Define a fault-tolerant workflow pairing GitHub Copilot (solution synthesis) with Microsoft Copilot (markup, parity, polish). Includes role boundaries, escalation logic, and fallback strategies. Insight from July 27 session; defer for later mapping</li>
 <li>🟨 Create persistent wayfinder @ all PDFs that originate @ CAps website</li>
 </ul></div></section>
 
