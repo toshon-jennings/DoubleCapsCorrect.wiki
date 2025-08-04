@@ -6,4 +6,4 @@
 
 ## Open About
 
-`Ctrl + Shift + Win + C`
+`Ctrl + Shift + Alt + C`
