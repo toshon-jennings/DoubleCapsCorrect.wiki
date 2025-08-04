@@ -1,4 +1,4 @@
-## Sidebar 
+## Quick Links 
 
 ### For more, see Wiki Pages above
 
