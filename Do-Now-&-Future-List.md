@@ -48,4 +48,6 @@
 <li>🧭 ToolTip and onboarding flow: "On launch, guide users with ToolTip and intro overlay" — from initial Verify_Hashes_2.1.1.txt, not yet implemented</li>
 <li>⚙️ GitHub Apps audit: "Explore label/milestone automation, webhook clarity, and cockpit-native integration" — from Future List sketch, not yet implemented</li>
 
+***
+
 **Context:** Aligns with Toshon's cockpit philosophy—transparent tooling, zero overwrite, and additive integration. Visit [CAps-Cortex™ Home](https://toshon-jennings.github.io/caps-cortex/) for latest **Do Now** and **Future Lists**.
