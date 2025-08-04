@@ -1,4 +1,4 @@
-## Fix double-caps
+## Fix Double-Caps
 
 <code>Win + `</code>
 
