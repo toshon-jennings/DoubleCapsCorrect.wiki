@@ -2,8 +2,14 @@
 <section>
 <div>
 <h3>Immediate, actionable tasks for CAps™ v2.1.1 and caps-cortex refinement</h3>
-<p>🟨 → Not started | 🕓 → Waiting / Scheduled    | 🚧 → Setup in progress</p>
-<p>🛠️ → In progress | 🧪 → Experimental / Testing | ✅ → Completed</p>
+| Status Icon | Meaning                  |
+|-------------|--------------------------|
+| 🟨          | Not started              |
+| 🕓          | Waiting / Scheduled      |
+| 🚧          | Setup in progress        |
+| 🛠️          | In progress              |
+| 🧪          | Experimental / Testing   |
+| ✅          | Completed                |
 <hr>
 <ul>
 <li>✅ Finalize and audit CAps v2.1.1 ZIP bundle</li>
