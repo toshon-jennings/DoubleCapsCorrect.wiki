@@ -8,4 +8,4 @@ I founded CRTA to expand access to tech careers for middle and high school stude
 Explore the interactive version here:  
 👉 <a href="https://online.fliphtml5.com/City-Lights/ynot/" target="_blank" rel="noopener">Open Flipbook
 </a>
-> To open Flipbook in a new tab, right-click for context menu and select _Open in new tab_. Optimized for mobile and widescreen.
+> To open Flipbook in a new tab, right-click for context menu and select _Open link in new tab_. Optimized for mobile and widescreen.
