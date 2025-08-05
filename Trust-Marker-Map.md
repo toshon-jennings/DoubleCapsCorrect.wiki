@@ -71,6 +71,3 @@ Trust markers are deliberate design elements that signal clarity, authenticity, 
 - Increases confidence during self-directed exploration  
 - Encourages collaborative editing through visible stewardship  
 
----
-
-Let me know if you'd like additional entries scaffolded — maybe for “Status” or “Orientation”? Or I can help weave this into your existing cockpit Wiki layout for seamless integration.
