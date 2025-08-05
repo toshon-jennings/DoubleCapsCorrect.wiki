@@ -1,6 +1,6 @@
 ## Fix Double-Caps
 
-<code>Win + `</code>
+<code>Win + `</code> (backtick)
 
 ***
 
