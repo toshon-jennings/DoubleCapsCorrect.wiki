@@ -8,6 +8,8 @@ I have to do better with this journal. It could really help me eyeball my projec
 * **Yesterday or Before:** Started building 2 RPGs, but quickly reached limits with Claude and Replit
 * **New Tools:** [Formspree](https://formspree.io/projects/2797805922934586864/overview); [FlipHTML5](https://fliphtml5.com/login.php?backurl=/dashboard/publications); [Dyad](https://github.com/dyad-sh/dyad) free, local, open-source AI app builder; [Cursor](https://docs.cursor.com/en/welcome); [CodeSandbox](https://codesandbox.io/dashboard/recent); **[Lovable](https://lovable.dev/)**, which may be worth investing in 
 
+***
+
 ## **8-02-2025**
 I'm not even gonna lie here; I forgot I was keeping this journal. There have been several updates in the past few days, but  I don't know where to begin with it. I'm not sure I recall it all.
 
