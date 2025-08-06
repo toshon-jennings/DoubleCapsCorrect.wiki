@@ -1,3 +1,20 @@
+## **8-06-2025**
+I have to do better with this journal. It could really help me eyeball my projects better.
+
+### What I've been working on the past few days:
+* Today: 
+> Websites for [CRTA](https://toshon-jennings.github.io/crta/#home) and [City Lights Junior Tech Academy](https://toshon-jennings.github.io/city-lights-jr-TA/). CRTA.ltd is not working yet because I am blocked from making DNS changes; awaiting response from customer support.
+*  
+
+## **8-02-2025**
+I'm not even gonna lie here; I forgot I was keeping this journal. There have been several updates in the past few days, but  I don't know where to begin with it. I'm not sure I recall it all.
+
+I had to invest in a Claude subscription today. Sonnet 4 has been such a boon that I can no longer ignore the benefits. 
+
+**Random Note:** I had a wonderful interaction today. There was a little boy of 4 named Nasir who went to work with his dad today at the neighborhood shoe repair shop. As I was waking down the street he pointed at me in the way that I point to people and said, "You're cool. And you're handsome." I struck up a conversation with him and the shopkeeper, and went inside to meet his dad. It made my day and I won't soon forget it.
+
+***
+
 ## **7-29-2025**
 I wish I had thought of this when I began this project, but such is life. I am nearly a week into this random project which has become my main online base of operations.
 
@@ -16,21 +33,6 @@ After about a day of use, I decided to retool "CAps" as I was now calling with s
 I started with two pages—CAps Homepage (where you download the app), and Download and Verification Guide, which explains how to verify the authenticity and integrity of CAps. Not long into the project, I realized I needed to keep a log. I didn't want to lose a lot of time organizing notes, and I wanted to centralize them. I saw myself going back to the CAps "website" for a To Do list, and I decided that I would write the page (CAps-Context Home). Immediately, I included Project Log, although I was already about three or four days in. I pieced the past few days together the best I could, and began using Copilot to keep track of my Do Now and Future Lists. Suddenly, this GitHub repo had become a cockpit with Copilot along for the ride.
 
 The changes over the past few days have been fast and furious; I can't keep track of them all. This journal will help, though.
-
-***
-## **8-02-2025**
-I'm not even gonna lie here; I forgot I was keeping this journal. There have been several updates in the past few days, but  I don't know where to begin with it. I'm not sure I recall it all.
-
-I had to invest in a Claude subscription today. Sonnet 4 has been such a boon that I can no longer ignore the benefits. 
-
-**Random Note:** I had a wonderful interaction today. There was a little boy of 4 named Nasir who went to work with his dad today at the neighborhood shoe repair shop. As I was waking down the street he pointed at me in the way that I point to people and said, "You're cool. And you're handsome." I struck up a conversation with him and the shopkeeper, and went inside to meet his dad. It made my day and I won't soon forget it.
-
-***
-## **8-06-2025**
-I have to do better with this journal. It could really help me eyeball my projects better.
-
-### What I've been working on the past few days:
-* Website for CRTA
-> 
+ 
 
  
