@@ -6,7 +6,7 @@ I have to do better with this journal. It could really help me eyeball my projec
 * **Today:** Built chatbot ("Capsington") for [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) using Elfsight (which I just discovered today). I should add to Process Insights that the key to getting anything out of that thing was thoroughly customizing it using ChatGPT, Claude Sonnet, and Microsoft Copilot
 * **Yesterday or Before:** Began organizing original study content for Security+ prep, including JeopardyLabs boards
 * **Yesterday or Before:** Started building 2 RPGs, but quickly reached limits with Claude and Replit
-* **New Tools:** [Formspree](https://formspree.io/projects/2797805922934586864/overview) | [FlipHTML5](https://fliphtml5.com/login.php?backurl=/dashboard/publications) | [Dyad](https://github.com/dyad-sh/dyad) free, local, open-source AI app builder | [Cursor](https://docs.cursor.com/en/welcome) | [CodeSandbox](https://codesandbox.io/dashboard/recent) | **[Lovable](https://lovable.dev/)**, which may be worth investing in 
+* **New Tools:** [Formspree](https://formspree.io/projects/2797805922934586864/overview) | [FlipHTML5](https://fliphtml5.com/login.php?backurl=/dashboard/publications) | [Dyad](https://github.com/dyad-sh/dyad) (free, local, open-source AI app builder) | [Cursor](https://docs.cursor.com/en/welcome) | [CodeSandbox](https://codesandbox.io/dashboard/recent) | **[Lovable](https://lovable.dev/)** (which may be worth investing in)
 
 ***
 
