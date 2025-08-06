@@ -2,9 +2,11 @@
 I have to do better with this journal. It could really help me eyeball my projects better.
 
 ### What I've been working on the past few days:
-* Today: 
-> Websites for [CRTA](https://toshon-jennings.github.io/crta/#home) and [City Lights Junior Tech Academy](https://toshon-jennings.github.io/city-lights-jr-TA/). CRTA.ltd is not working yet because I am blocked from making DNS changes; awaiting response from customer support.
-*  
+* **Today:** Websites for [CRTA](https://toshon-jennings.github.io/crta/#home) and [City Lights Junior Tech Academy](https://toshon-jennings.github.io/city-lights-jr-TA/). CRTA.ltd is not working yet because I am blocked from making DNS changes; awaiting response from customer support.
+* **Today:** Built chatbot ("Capsington") for [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) using Elfsight (which I just discovered today). I should add to Process Insights that the key to getting anything out of that thing was thoroughly customizing it using Chat GPT, Claude Sonnet, and Microsoft Copilot
+* **Yesterday or Before:** Began organizing original study content for Security+ prep, including JeopardyLabs boards
+* **Yesterday or Before:** Started building 2 RPGs, but quickly reached limits with Claude and Replit
+* **New Tools:** [Formspree](https://formspree.io/projects/2797805922934586864/overview); [FlipHTML5](https://fliphtml5.com/login.php?backurl=/dashboard/publications); [Dyad](https://github.com/dyad-sh/dyad) free, local, open-source AI app builder; [Cursor](https://docs.cursor.com/en/welcome); [CodeSandbox](https://codesandbox.io/dashboard/recent); **[Lovable](https://lovable.dev/)**, which may be worth investing in 
 
 ## **8-02-2025**
 I'm not even gonna lie here; I forgot I was keeping this journal. There have been several updates in the past few days, but  I don't know where to begin with it. I'm not sure I recall it all.
