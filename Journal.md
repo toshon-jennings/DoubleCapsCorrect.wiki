@@ -26,6 +26,11 @@ I had to invest in a Claude subscription today. Sonnet 4 has been such a boon th
 **Random Note:** I had a wonderful interaction today. There was a little boy of 4 named Nasir who went to work with his dad today at the neighborhood shoe repair shop. As I was waking down the street he pointed at me in the way that I point to people and said, "You're cool. And you're handsome." I struck up a conversation with him and the shopkeeper, and went inside to meet his dad. It made my day and I won't soon forget it.
 
 ***
+## **8-06-2025**
+I have to do better with this journal. It could really help me eyeball my projects better.
 
+### What I've been working on the past few days:
+* Website for CRTA
+> 
 
  
