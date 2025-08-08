@@ -7,7 +7,7 @@ I've begun learning about [n8n](https://n8n.io/), but I want to become exhausted
 
 Re. "SysAudit™", I plan to create a Windows .exe tonight; it displays beautifully in PowerShell, and looks as good in a Linux or Mac terminal (an HTML page also opens in the default browser):
 * I changed the name from "SysConfig Lite" to "SysAudit" because legal
-* After I decided on my cross-platform approach, I discussed my thoughts with Claude, who has written "[[Creating Cross-Platform Executables Guide]]"
+* After I decided on my cross-platform approach, I discussed my thoughts with Claude, who has written "[Creating Cross-Platform Executables Guide](https://github.com/toshon-jennings/caps-cortex/wiki/Creating-Cross-Platform-Executables-Guide)"
 
 ***
 
