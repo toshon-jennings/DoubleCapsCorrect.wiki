@@ -1,9 +1,22 @@
+## **8-07-2025**
+Two consecutive days—nice!
+
+With the help of Claude Sonnet, primarily, I've built a script that will give me simple system info that I want when configuring a new laptop for myself—namely, installed apps, development environments, etc. I don't want to have to wade through an unwieldy terminal output to get it. Even a tool like Speccy, which I love, is more than I want to go through to get this information. I tried to find something because I can't imagine that it hasn't been built already; but, I didn't find it, so I created it. I'll link it here after I move it to GitHub.
+
+I've begun learning about [n8n](https://n8n.io/), but I want to become exhausted with Gumloop, first. Still, I may have to create a project with n8n, because now it's getting under my skin.
+
+Re. "SysAudit™", I plan to create a Windows .exe tonight; it displays beautifully in PowerShell, and looks as good in a Linux or Mac terminal (an HTML page also opens in the default browser):
+* I changed the name from "SysConfig Lite" to "SysAudit" because legal
+* After I decided on my cross-platform approach, I discussed my thoughts with Claude, who has written "[[Creating Cross-Platform Executables Guide]]"
+
+***
+
 ## **8-06-2025**
 I have to do better with this journal. It could really help me eyeball my projects better.
 
 ### What I've been working on the past few days:
 * **Today:** Websites for [CRTA](https://toshon-jennings.github.io/crta/#home) and [City Lights Junior Tech Academy](https://toshon-jennings.github.io/city-lights-jr-TA/). CRTA.ltd is not working yet because I am blocked from making DNS changes; awaiting response from customer support.
-* **Today:** Built chatbot ("Capsington") for [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) using Elfsight (which I just discovered today). I should add to Process Insights that the key to getting anything out of that thing was thoroughly customizing it using ChatGPT, Claude Sonnet, and Microsoft Copilot
+* **Today:** Built chatbot ("Capsington™") for [About Toshon](https://toshon-jennings.github.io/caps-cortex/about.html) using Elfsight (which I just discovered today). I should add to Process Insights that the key to getting anything out of that thing was thoroughly customizing it using ChatGPT, Claude Sonnet, and Microsoft Copilot
 * **Today:** Joined [Google Developer Program](https://developers.google.com/program/my-benefits)
 * **Yesterday or Before:** Began organizing original study content for Security+ prep, including JeopardyLabs boards
 * **Yesterday or Before:** Started building 2 RPGs, but quickly reached limits with Claude and Replit
@@ -23,12 +36,12 @@ I had to invest in a Claude subscription today. Sonnet 4 has been such a boon th
 ## **7-29-2025**
 I wish I had thought of this when I began this project, but such is life. I am nearly a week into this random project which has become my main online base of operations.
 
-While Project Log and CAps-Cortex Home capture a sort of running trail that is much more wieldy than looking through commits, and Process Insights captures a lot of what may have ended up here had I not done that first (and I'm glad I did), there are a lot of other thoughts that I want to keep track of, and which might be helpful to someone on this project, a branch, or some other endeavor entirely.
+While Project Log and CAps-Cortex™ Home capture a sort of running trail that is much more wieldy than looking through commits, and Process Insights captures a lot of what may have ended up here had I not done that first (and I'm glad I did), there are a lot of other thoughts that I want to keep track of, and which might be helpful to someone on this project, a branch, or some other endeavor entirely.
 
 I've been looking for a reason to write every day; this will suffice.
 
 ### How It Started
-I created CAps because I type fast and I have a bad habit of holding the Shift key a beat too long. That means I end up with lots of "double-caps." I always have to drag the mouse away from productive work to correct this mistake that my brain just won't seem to resolve. After I ran out of patience with the issue, I wrote a PowerShell script that acted on the applications I was most concerned about at the time (Word and LibreOffice). I don't think I even tested it anywhere else. Thus, I continued to suffer in the browser and every other platform.
+I created CAps™ because I type fast and I have a bad habit of holding the Shift key a beat too long. That means I end up with lots of "double-caps." I always have to drag the mouse away from productive work to correct this mistake that my brain just won't seem to resolve. After I ran out of patience with the issue, I wrote a PowerShell script that acted on the applications I was most concerned about at the time (Word and LibreOffice). I don't think I even tested it anywhere else. Thus, I continued to suffer in the browser and every other platform.
 
 I lost touch with the script. I remembered it again one day when I was being annoyed with my unresolved habit, and decided to have a random conversation with Microsoft Copilot about it. At the end of that conversation, I decided to use AutoHotkeys to whip up a new version. It worked well after some tweaking, and I decided to upload it to GitHub for safekeeping (and to get some actual use out of this account). 
 
