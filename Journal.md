@@ -19,21 +19,10 @@ SysAudit as a Python script is fully functional (the "base model"); next steps a
 >* Enables chaining with other tasks (e.g., summarize → run script → log output)
 
 ### 🪟 Windows Executable
-> **Goal:** High-level summary, trust signals, shareable report
-> **Interface:** Branded HTML report + Email/PDF buttons
-> **Features:** 
->* Clean layout with branding
->* Summary stats, icons, and visula
->* PDF export for assignments or documentation
->* Optional glossary or guided mode
-
-
-
-
-
-
-
-
+<p><strong>Everyday users double-click an icon to run.</strong></p>
+> Tools: Desktop or Start Menu
+> Benefits:
+>* Process familiarity
 
 ***
 
