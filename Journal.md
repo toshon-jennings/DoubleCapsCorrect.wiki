@@ -23,11 +23,8 @@ SysAudit as a Python script is fully functional (the "base model"); next steps a
 
 ### 🪟 Windows Executable
 <p><strong>Everyday users double-click an icon to run.</strong></p>
-<p><strong>Tools:</strong></p> Desktop or Start Menu
-<p><strong>Benefit</strong></p>
-<ul>
-<li>Process familiarity</li>
-</ul>
+<p><strong>Tools:</strong> Desktop or Start Menu</p>
+<p><strong>Benefit:</strong> Process familiarity</p>
 
 ***
 
