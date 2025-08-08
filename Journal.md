@@ -5,30 +5,20 @@ SysAudit as a Python script is fully functional (the "base model"); next steps a
 
 ### 🟠 Web Embed + GitHub Integration Use Case: 
 <p><strong>Users visit site, interact with script via embedded UI, and optionally view the code for transparency.</strong></p>
-- **Tools:** Embed Gradio or Streamlit into your Cert-Ready or City Lights site
-- **Benefits:**
-- Seamless brand integration
-- Optional “View Source” button for transparency
-- Cockpit Bonus: Add a toggle for “Beginner” vs “Advanced” modes
-> **Goal:** Deep audit, full control, CLI flags, JSON output
-> **Interface:** CLI and config file
-> **Features:** 
->* Modular plugin architecture
->* --json, --no-html, --quiet, --hash flags
->* Configurable output paths and verbosity
->* Hashing for integrity
->* Optional email/PDF export
+> **Tools:** Embed Gradio or Streamlit into site
+> **Benefits:**
+>* Seamless brand integration
+>* Optional “View Source” button for transparency
+>* Cockpit Bonus: Add a toggle for “Beginner” vs “Advanced” modes
 
-### Educators/Students: 
-> **Goal:** Learn system anatomy, explore environments
-> **Interface:** HTML report + interactive UI
-> **Features:** 
->* Expandable sections with icons and tooltips
->* "What does this mean?" links or hover cards
->* PDF export for assignments or documentation
->* Optional glossary or guided mode
+### 🔵 Gemini CLI Plugin
+<p><strong>Tech-savvy users run script as part of a Gemini CLI workflow.</strong></p>
+> Tools: Wrap your script in a Gemini CLI plugin or callable module
+> Benefits:
+>* Integrates with CLI fork (created today)
+>* Enables chaining with other tasks (e.g., summarize → run script → log output)
 
-### Non-Technical Users/Executives: 
+### 🪟 Windows Executable
 > **Goal:** High-level summary, trust signals, shareable report
 > **Interface:** Branded HTML report + Email/PDF buttons
 > **Features:** 
@@ -39,11 +29,7 @@ SysAudit as a Python script is fully functional (the "base model"); next steps a
 
 
 
-🔵 4. Gemini CLI Plugin Use Case: Tech-savvy users run your script as part of a Gemini CLI workflow.
-- Tools: Wrap your script in a Gemini CLI plugin or callable module
-- Benefits:
-- Integrates with your future CLI fork
-- Enables chaining with other tasks (e.g., summarize → run script → log output) Also, my initial thought was an executable.
+
 
 
 
