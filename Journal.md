@@ -2,7 +2,7 @@
 I had a most interesting day re. my AI interactions—particularly, AI Studio and Claude (both Sonnet and Opus). I don't want to overwhelm this page, so I'll create a page [here](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki/Claude's-Curious-Confession) and [here](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki/Google-AI-Studio's-Moment-of-Clarity) for posterity. These were surprising and enlightening experiences.
 
 SysAudit as a Python script is fully functional (the "base model"); next steps are a three-pronged distribution approach, focused on three audiences:
-**Technical Users/IT Pros:** 
+### Technical Users/IT Pros: 
 > **Goal:** Deep audit, full control, CLI flags, JSON output
 > **Interface:** CLI and config file
 > **Features:** 
