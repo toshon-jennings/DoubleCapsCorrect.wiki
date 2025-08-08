@@ -5,11 +5,13 @@ SysAudit as a Python script is fully functional (the "base model"); next steps a
 
 ### 🟠 Web Embed + GitHub Integration Use Case: 
 <p><strong>Users visit site, interact with script via embedded UI, and optionally view the code for transparency.</strong></p>
-> **Tools:** Embed Gradio or Streamlit into site
-> **Benefits:**
->* Seamless brand integration
->* Optional “View Source” button for transparency
->* Cockpit Bonus: Add a toggle for “Beginner” vs “Advanced” modes
+<p><strong>Tools:</strong> Embed Gradio or Streamlit into site</p>
+<p><strong>Benefits:</strong></p>
+<ul>
+<li>Seamless brand integration
+<li>Optional “View Source” button for transparency
+<li>Cockpit Bonus: Add a toggle for “Beginner” vs “Advanced” modes
+</ul>
 
 ### 🔵 Gemini CLI Plugin
 <p><strong>Tech-savvy users run script as part of a Gemini CLI workflow.</strong></p>
