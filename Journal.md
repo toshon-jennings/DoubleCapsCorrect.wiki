@@ -6,7 +6,7 @@ SysAudit as a Python script is fully functional (the "base model"); next steps a
 > **Goal:** Deep audit, full control, CLI flags, JSON output
 > **Interface:** CLI and config file
 > **Features:** 
->> Modular plugin architecture
+>* Modular plugin architecture
 
 ***
 
