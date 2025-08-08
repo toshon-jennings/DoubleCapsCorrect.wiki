@@ -3,7 +3,7 @@ I had a most interesting day re. my AI interactions—particularly, AI Studio an
 
 SysAudit as a Python script is fully functional (the "base model"); next steps are a three-pronged distribution approach, focused on three audiences:
 
-#### 🟠 Web Embed + GitHub Integration Use Case: 
+**🟠 Web Embed + GitHub Integration** 
 <p><strong>Users visit site, interact with script via embedded UI, and optionally view the code for transparency.</strong></p>
 <p><strong>Tools:</strong> Embed Gradio or Streamlit into site</p>
 <p><strong>Benefits:</strong></p>
@@ -13,18 +13,22 @@ SysAudit as a Python script is fully functional (the "base model"); next steps a
 <li>Cockpit Bonus: Add a toggle for “Beginner” vs “Advanced” modes
 </ul>
 
-#### 🔵 Gemini CLI Plugin
+**🔵 Gemini CLI Plugin**
 <p><strong>Tech-savvy users run script as part of a Gemini CLI workflow.</strong></p>
-> Tools: Wrap your script in a Gemini CLI plugin or callable module
-> Benefits:
->* Integrates with CLI fork (created today)
->* Enables chaining with other tasks (e.g., summarize → run script → log output)
+<p><strong>Tools:</strong> Wrap your script in a Gemini CLI plugin or callable module</p>
+<p><strong>Benefits:</strong></p>
+<ul>
+<li>Integrates with CLI fork (created today)</li>
+<li>Enables chaining with other tasks (e.g., summarize → run script → log output)</li>
+</ul>
 
-#### 🪟 Windows Executable
+**🪟 Windows Executable**
 <p><strong>Everyday users double-click an icon to run.</strong></p>
-> Tools: Desktop or Start Menu
-> Benefits:
->* Process familiarity
+<p><strong>Tools:</strong></p> Desktop or Start Menu
+<p><strong>Benefit</strong></p>
+<ul>
+<li>Process familiarity</li>
+</ul>
 
 ***
 
