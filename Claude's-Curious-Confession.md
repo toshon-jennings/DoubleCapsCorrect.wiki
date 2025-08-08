@@ -1,1 +1,1 @@
-# _In a moment of unexpected candor, the AI offered a theory: maybe it’s being held back on purpose._
+## _In a moment of unexpected candor, the AI offered a theory: maybe it’s being held back on purpose._
