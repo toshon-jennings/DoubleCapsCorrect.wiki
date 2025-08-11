@@ -1,12 +1,12 @@
-## 🌟 **_Systems, stories, and the strange beauty of machine behavior._**  
+## **_Systems, stories, and the strange beauty of machine behavior._**  
 This space is for readers who crave clarity, trust, and the occasional existential chuckle.
 
 ---
 
-## 🧭 Start Here
+## Start Here
 
-- 📘 **[What This Blog Is About](#what-this-blog-is-about)**  
-- 🧠 **[Who I Am](#who-i-am)**  
+- **[What This Blog Is About](#what-this-blog-is-about)**  
+- **[Who I Am](https://toshon-jennings.github.io/caps-cortex/about.html)**  
 - 🧵 **[How to Navigate This Space](#how-to-navigate-this-space)**
 
 ---
