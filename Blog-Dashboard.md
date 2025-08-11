@@ -5,8 +5,7 @@
 ## 📌 Current Focus
 
 - 🛠️ **In Progress**:  
-  - [ ] *Essay on AI humility and performative competence*  
-  - [ ] *Modular prose experiment: pacing through irony*  
+  - [ ] *Exploration of phenomenon of people having relationships with AIs*  
   - [ ] *KDP optimization: keywords, categories, discoverability*
 
 - 🧠 **Thinking About**:  
@@ -28,10 +27,10 @@
 
 ## 🔮 Upcoming Ideas
 
-- 🧠 *“The Poet Was Not Human”* — dissecting machine-authored empathy  
-- 📐 *“Modular Truths”* — using code syntax to reveal philosophical tension  
-- 🧭 *“Documentation as Emotional Cartography”*  
-- 🧱 *“Trust Architecture”* — designing systems that feel honest
+- *“The Poet Was Not Human”* — dissecting machine-authored empathy  
+- *“Modular Truths”* — using code syntax to reveal philosophical tension  
+- *“Documentation as Emotional Cartography”*  
+- *“Trust Architecture”* — designing systems that feel honest
 
 ---
 
