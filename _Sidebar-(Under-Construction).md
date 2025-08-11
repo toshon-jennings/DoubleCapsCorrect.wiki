@@ -13,6 +13,7 @@
 
 ### 📝 Blog
 
+- [[Blog Home]]
 - [[Always Hallucinating]]
 
 ### 🧠 Learning
