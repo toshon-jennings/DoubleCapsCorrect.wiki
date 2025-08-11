@@ -11,6 +11,10 @@
 - 📨 [[Contact]]
 - 📄 [[License & Attribution]]
 
+### 📝 Articles
+
+- [[Always Hallucinating]]
+
 ### 🧠 Learning
 
 - 🎓 [[First-Time Setup]]
