@@ -1,3 +1,12 @@
+## **8-10-2025**
+Instead of an article, I took those experiences with Claude and AI Studio and wrote an essay. I've packaged it as a book and plan to push it on Amazon for now (on-demand). 
+
+I began building a service to easily convert PDFs to EPUB or flipbook. It's going okay; I don't expect success tonight, but I'll be working on that for the next day or so.
+
+Due to IP concerns, I won't put the essay-book here yet. I'm pretty happy with the results, especially for an unplanned project.
+
+***
+
 ## **8-08-2025**
 I had a most interesting day re. my AI interactions—particularly, AI Studio and Claude (both Sonnet and Opus). I don't want to overwhelm this page, so I'll create a page [here](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki/Claude's-Curious-Confession) and [here](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki/Google-AI-Studio's-Moment-of-Clarity) for posterity. These were surprising and enlightening experiences.
 
