@@ -15,7 +15,7 @@ This space is for readers who crave clarity, trust, and the occasional existenti
 
 This blog explores the intersection of:
 
-- 🤖 AI behavior, humility, and trust  
+- 🤖 AI psychology and behavior  
 - 🧱 Systems design with emotional intelligence  
 - ✍️ Modular prose and reflective writing  
 - 🧭 Documentation as a philosophical act
@@ -26,10 +26,10 @@ Whether you're a technologist, educator, or just curious about the uncanny valle
 
 ## 🧠 Who I Am
 
-Hi, I’m Toshon—IT systems manager, educator, and founder of:
+Hi, I’m Toshon—IT systems manager, educator, designer, and founder of:
 
 - 🎓 [Cert-Ready Technology Academy](#)  
-- 🌆 [City Lights Junior Tech Academy](#)
+- 🌆 [CAps](#)
 
 I write to interrogate the boundaries between machine competence and human meaning. My work blends infrastructure, emotional pacing, and user-centered design.
 
