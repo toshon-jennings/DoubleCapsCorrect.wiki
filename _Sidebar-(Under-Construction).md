@@ -11,7 +11,7 @@
 - 📨 [[Contact]]
 - 📄 [[License & Attribution]]
 
-### 📝 Articles
+### 📝 Blog
 
 - [[Always Hallucinating]]
 
