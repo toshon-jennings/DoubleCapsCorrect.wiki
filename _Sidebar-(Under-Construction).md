@@ -12,7 +12,7 @@
 - 📄 [[License & Attribution]]
 
 ### 📝 Blog
-
+- [[Blog Home]]
 - [[Blog Dashboard]]
 - [[Always Hallucinating]]
 
