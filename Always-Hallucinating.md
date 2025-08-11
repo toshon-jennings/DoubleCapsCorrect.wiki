@@ -12,6 +12,6 @@ I didn't catch it at the time, or even on my first few read-throughs. The meta-l
 if (content === true && speaker instanceof Human) {
     // noice
 } else {
-    console.warn("Poetic insight from non-member of 'we'");
+    console.warn("Deep insight from non-member of 'we'");
 }
 ```
