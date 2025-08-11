@@ -12,7 +12,7 @@
 - 📄 [[License & Attribution]]
 
 ### 📝 Blog
-- [[Blog Home]]
+- [[💻 Welcome to Toshon’s Blog]]
 - [[Blog Dashboard]]
 - [[Always Hallucinating]]
 
