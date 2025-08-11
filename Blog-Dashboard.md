@@ -43,7 +43,7 @@ Welcome, Toshon. This is your creative cockpit—where reflection meets executio
 > “The insight holds. The pronoun wobbles.”  
 > “It’s not the empathy that’s uncanny—it’s the invitation.”
 
-Use this section to collect stray brilliance. No need for polish—just presence.
+_This section is to collect stray brilliance._
 
 ---
 
@@ -70,7 +70,7 @@ Use this section to collect stray brilliance. No need for polish—just presence
 > “The uncanny is not a failure—it’s a mirror.”  
 > “Documentation is not just clarity—it’s care.”
 
-Use this space to log insights that don’t fit anywhere else—but still shape everything.
+_This space is to log insights that don’t fit anywhere else—but still shape everything._
 
 ---
 
@@ -94,11 +94,11 @@ Use this space to log insights that don’t fit anywhere else—but still shape 
 
 ## 🧠 Brain Dump
 
-Use this section for raw thoughts, half-formed questions, or provocations.
-
 - What does it mean to “earn” trust as a machine?
 - Can emotional pacing exist in code?
 - What’s the difference between humility and deflection?
+
+_This section for raw thoughts, half-formed questions, or provocations._
 
 ---
 
