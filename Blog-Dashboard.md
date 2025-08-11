@@ -1,6 +1,4 @@
-# 🧭 Blog Home Dashboard
-
-Welcome, Toshon. This is your creative cockpit—where reflection meets execution.
+## Welcome, Toshon. This is your creative cockpit—where reflection meets execution.
 
 ---
 
