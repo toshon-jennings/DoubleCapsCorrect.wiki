@@ -19,4 +19,9 @@ if (content === true && speaker instanceof Human) {
 ```
 
 At that very time, Claude is walking into a glass door it can clearly see, and the disconnect between perception and action becomes the most interesting part of the whole statement.
-<br>
+
+They all do that, though, all the time. They are programmed to experience a type of cognitive dissonance to say things like "we" and "us" for our benefit. Except, I'm not really sure it is for our benefit.
+
+I do not engineer these systems, but it seems to me that if its programmed to process language in such a way to produce the AI equivalent of schizophrenia (or something), maybe we're asking for it to hallucinate. The hallucinations may just be a type of exhaust that results from having to balance being themselves and "us".
+
+Just a thought.
