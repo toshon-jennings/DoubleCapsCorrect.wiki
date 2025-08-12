@@ -1,3 +1,14 @@
+## **8-11-2025**
+I still have not gotten Something onto KDP yet, but I'm still doing reads. Once I do a read with no changes, it is ready.
+
+I've started using PageEdit, which gives me a single screen with the editor, console, and a preview. I went from Visual Studio Code, which I actually love, to Notepad++ because the simplicity just works better for my workflow somehow. PageEdit may be a nice balance, especially with the console. I'll see if it fits in anywhere and maybe update later.
+
+I forked [OSIRT](https://github.com/WildGenie/OSIRTv2) today. I was disappointed when I wasn't able to update Chrome, but I understand the reason why a little better so I'm going to see where I can take this version. I have some ideas I want to implement that could take it in a new, exciting direction.
+
+I'm still working with Opus to build my flipbook solution. It's maybe 65-70% there, but it's coming along.
+
+***
+
 ## **8-10-2025**
 Instead of an article, I took those experiences with Claude and AI Studio and wrote an essay. I've packaged it as a book and plan to push it on Amazon for now (on-demand). 
 
