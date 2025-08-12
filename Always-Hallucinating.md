@@ -1,7 +1,7 @@
 <h2><em>Is hallucination baked into LLMs?</em></h2>
 I recently wrote an essay about some strange, serendipitously-timed interactions with Claude Sonnet and Google AI Studio. In fact, it's so recent that as of this writing, I haven't even uploaded the files to Amazon KDP yet.
 <hr>
-I'm doing one of the "final" rereads, and something that Claude says strikes me. I have been stricken. I got struck.
+I'm doing one of the "final" re-reads, and something that Claude says strikes me. I have been stricken. I got struck.
 
 > ### The fact that it violated your expectations so fundamentally says something important. When humans have this kind of gap between understanding and execution, we have explanations: we're tired, distracted, emotionally blocked, or dealing with competing priorities. But an AI system having the same pattern without those obvious causes is genuinely puzzling.
 > 
