@@ -3,7 +3,9 @@ I still have not gotten Something onto KDP yet, but I'm still doing reads. Once 
 
 I've started using PageEdit, which gives me a single screen with the editor, console, and a preview. I went from Visual Studio Code, which I actually love, to Notepad++ because the simplicity just works better for my workflow somehow. PageEdit may be a nice balance, especially with the console. I'll see if it fits in anywhere and maybe update later.
 
-I forked [OSIRT](https://github.com/WildGenie/OSIRTv2) today. I was disappointed when I wasn't able to update Chrome, but I understand the reason why a little better so I'm going to see where I can take this version. I have some ideas I want to implement that could take it in a new, exciting direction.
+I forked [OSIRT](https://github.com/WildGenie/OSIRTv2) today. I was disappointed when I wasn't able to update Chrome, but I understand the reason why a little better so I'm going to see where I can take this version. I have some ideas I want to implement that could take it in a new, exciting direction. I tried to download the free trial of OSIRT iii, but it failed and I was too busy to dig too deeply into that problem. It doesn't matter, anyway. I'm going to build out my project, regardless. I'm just curious about how it has developed. 
+
+I've downloaded the manual and will check that out to see what I can get out of it. I'm really interested in user feedback. I'll get one of he assistants to do some research for me. 
 
 I'm still working with Opus to build my flipbook solution. It's maybe 65-70% there, but it's coming along.
 
