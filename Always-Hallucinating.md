@@ -19,5 +19,5 @@ if (content === true && speaker instanceof Human) {
 }
 ```
 
-At that time of speaking, Claude is walking into a glass door it can clearly see, and the disconnect between perception and action becomes the most interesting part of the whole statement.
+At that very time, Claude is walking into a glass door it can clearly see, and the disconnect between perception and action becomes the most interesting part of the whole statement.
 <br>
