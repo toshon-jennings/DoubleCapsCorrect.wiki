@@ -1,4 +1,4 @@
-## **8-14-2025
+## **8-14-2025**
 ### 7:01 AM EST
 I'm going to see how writing in the morning helps.
 
