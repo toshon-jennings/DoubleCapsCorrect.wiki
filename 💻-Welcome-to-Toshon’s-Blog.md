@@ -29,7 +29,7 @@ Whether you're a technologist, educator, or just curious about the uncanny valle
 Hi, I’m Toshon—IT systems manager, educator, designer, and founder of:
 
 - 🎓 [Cert-Ready Technology Academy](#)  
--  [CAps](#)
+- <img src="/images/caps-logo.svg" width="24" height="24" alt="Custom Glyph"> [CAps](#)
 
 I write to interrogate the boundaries between machine competence and human meaning. My work blends infrastructure, emotional pacing, and user-centered design.
 
