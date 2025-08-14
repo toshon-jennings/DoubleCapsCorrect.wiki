@@ -1,3 +1,16 @@
+## **8-14-2025
+### 7:01 AM EST
+I'm going to see how writing in the morning helps.
+
+Considering time, day jobs are quite invasive.
+
+I've just sketched out the structure of {That-App}. It's going to require a wrapper, or I'm going to have to build different apps for iOS and Android. I'll have to build two versions of the wrapper, but I suspect that will be much simpler to do than building and maintaining two working versions of the app. I can just wrap a website and build the real app there.
+
+To work well, you must have peace.
+
+Love,
+Me
+
 ## **8-11-2025**
 * I still have not gotten Something onto KDP yet, but I'm still doing reads. Once I do a read with no changes, it is ready.
 
