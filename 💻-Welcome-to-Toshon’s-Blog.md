@@ -7,7 +7,7 @@ This space is for readers who crave clarity, trust, and the occasional existenti
 
 - **[What This Blog Is About](#what-this-blog-is-about)**  
 - **[Who I Am](https://toshon-jennings.github.io/caps-cortex/about.html)**  
-- 🧵 **[How to Navigate This Space](#how-to-navigate-this-space)**
+- **[How to Navigate This Space](#how-to-navigate-this-space)**
 
 ---
 
