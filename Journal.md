@@ -6,6 +6,8 @@ Considering time, day jobs are quite invasive.
 
 I've just sketched out the structure of {That-App}. It's going to require a wrapper, or I'm going to have to build different apps for iOS and Android. I'll have to build two versions of the wrapper, but I suspect that will be much simpler to do than building and maintaining two working versions of the app. I can just wrap a website and build the real app there.
 
+New tool alert--free and open source! [FontForge](https://fontforge.org/en-US/downloads/windows/)
+
 To work well, you must have peace.
 
 Love,
