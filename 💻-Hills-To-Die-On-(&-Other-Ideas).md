@@ -8,9 +8,9 @@ This space is for readers who crave clarity, trust, and the occasional existenti
 - **[Always Hallucinating](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki/Always-Hallucinating)**  
 - **[How to Navigate This Space](#how-to-navigate-this-space)**
 
-| How to Navigate This Space |  Main Wiki  |  Featured   |
-|------------|-------------|-------------|
-| [Learn more](https://toshon-jennings.github.io/caps-cortex/about.html) | [CAps™ Wiki](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki) | [Design](https://jeopardylabs.com/edit2/95768774) |
+| Get Around  |  Main Wiki  |  Featured   |
+|-------------|-------------|-------------|
+| [How to Navigate](#how-to-navigate-this-space) | [CAps™ Wiki](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki) | [Design](https://jeopardylabs.com/edit2/95768774) |
 
 ---
 
