@@ -1,15 +1,7 @@
 ## Quick Links 
 
 ### For more, see Wiki Pages above
-
-- 🏠 [[Home]]
-- 🧰 [[About CAps™]]
-- 🧬 [[About Cert-Ready Tech Academy]]
-  - 🛣️ [[Certification Pathways]]
-- 📜 [[Project Log]]
-- ❓ [[FAQ]]
-- 📨 [[Contact]]
-- 📄 [[License & Attribution]]
+<hr>
 
 ### 📝 Blog
 [[💻 Hills To Die On (& Other Ideas)]]
@@ -20,6 +12,14 @@
 
 <hr>
 
+- 🏠 [[Home]]
+- 🧰 [[About CAps™]]
+- 🧬 [[About Cert-Ready Tech Academy]]
+  - 🛣️ [[Certification Pathways]]
+- 📜 [[Project Log]]
+- ❓ [[FAQ]]
+- 📨 [[Contact]]
+- 📄 [[License & Attribution]]
 
 ### 🧠 Learning
 
