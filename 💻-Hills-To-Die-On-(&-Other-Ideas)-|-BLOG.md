@@ -4,10 +4,7 @@ This space is for readers who crave clarity, trust, and the occasional existenti
 ---
 
 ## Articles
- 
-| Get Around  |             |             |
-|-------------|-------------|-------------|
-| [How to Navigate](#how-to-navigate-this-space) | [Always Hallucinating](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki/Always-Hallucinating) | []() |
+[Always Hallucinating](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki/Always-Hallucinating) |
 
 ---
 
