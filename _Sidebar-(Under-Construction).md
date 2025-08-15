@@ -12,7 +12,7 @@
 - 📄 [[License & Attribution]]
 
 ### 📝 Blog
-- [[💻 Welcome to Toshon’s Blog]]
+- [[💻 Hills To Die On (& Other Ideas)]]
 - [[Blog Dashboard]]
 - [[Always Hallucinating]]
 
