@@ -3,8 +3,8 @@
 ### For more, see Wiki Pages above
 <hr>
 
-### 📝 Blog
-[[💻 Hills To Die On (& Other Ideas)]]
+### [[💻 Hills To Die On (& Other Ideas) | BLOG]]
+
 - [[Dashboard]]
 > **ARTICLES**
 >  - [[Always Hallucinating]]
