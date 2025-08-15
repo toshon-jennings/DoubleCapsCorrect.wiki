@@ -13,6 +13,7 @@
 
 ### 📝 Blog
 [[💻 Hills To Die On (& Other Ideas)]]
+
 <hr>
 > **Articles**
 >
