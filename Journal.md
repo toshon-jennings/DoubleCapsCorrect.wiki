@@ -6,6 +6,9 @@ They have made some pretty nice updates, so I'm going to spend some time there t
 
 TCS: I've achieved a nice design template (style, tone, technique) for the newsletter. I am about to build a chatbot in a Gmail sidebar. I'll update about my success or failure later.
 
+### 10:50 AM EST
+I'm having Claude restyle the CRTA website. I may have to host it somewhere besides GitHub for more control over the page> I may just set up a web server, although I'm not sure what that will do to my bill.
+
 ***
 
 ## **8-14-2025**
