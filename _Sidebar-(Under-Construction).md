@@ -6,8 +6,7 @@
 ### 📝 Blog
 [[💻 Hills To Die On (& Other Ideas)]]
 - [[Dashboard]]
-> **Articles**
->
+> **ARTICLES**
 >  - [[Always Hallucinating]]
 
 <hr>
