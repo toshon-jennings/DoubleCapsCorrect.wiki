@@ -61,11 +61,12 @@ Right now, the design does not feature any "trains" stopping.
 > **Enhanced Effects:**
 > 
 >  - Slight brightness increase when stopped (like train doors opening/interior lights)
-Maybe a subtle glow pulse during the stop
-Smoother acceleration curves that feel natural
-This would make your header feel like you're literally standing in a tech career "station" watching different pathway opportunities arrive, pause (giving students time to decide), and then depart toward their destinations!
+>  - Maybe a subtle glow pulse during the stop
+>  - Smoother acceleration curves that feel natural
+> This would make your header feel like you're literally standing in a tech career "station" watching different pathway opportunities arrive, pause (giving students time to decide), and then depart toward their destinations!
+> 
+> Should I implement this enhanced station experience? It's going to make the effect so much more immersive and meaningful!
 
-Should I implement this enhanced station experience? It's going to make the effect so much more immersive and meaningful!
 ***
 
 ## **8-14-2025**
