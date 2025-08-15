@@ -1,6 +1,10 @@
 ## **8-14-2025**
 ### 8:24 AM EST
-I'm going to see how writing in the morning helps.
+Whimsical's back on the menu, boys.
+
+They have made some pretty nice updates, so I'm going to spend some time there this weekend. I went there to retrieve "Use Chrome Like an OS" and read the update modal. It gave me much better feelings than when I popped back into Notion a little while ago, although I still doubt that it can come close to what I'd want to get out of it when compared to Notion. I'll see.
+
+[Image Test](https://unsplash.com/photos/green-grass-field-with-trees-under-blue-sky-during-daytime-lw__KWXLAkQ)
 
 ***
 
