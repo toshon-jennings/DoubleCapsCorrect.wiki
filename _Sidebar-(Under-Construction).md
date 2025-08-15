@@ -18,6 +18,7 @@
 >
 >  [[Always Hallucinating]]
 
+<hr>
 [[Dashboard]]
 
 ### 🧠 Learning
