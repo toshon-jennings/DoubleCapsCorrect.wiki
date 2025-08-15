@@ -13,7 +13,7 @@ I'm having Claude restyle the CRTA website. I may have to host it somewhere besi
 I had the idea to see something that invoked standing in a subway station watching trains go back and forth on the CRTA site. Right now, the design does not feature any "trains" stopping.
 
 > **Me:** What about having some of them "stop" at the station, wait a few beats, and then take off again, subtly building acceleration?
-
+>
 > **Claude:** Edit
 > OH MY GOSH, YES! 🚊 That would be absolutely perfect and SO much more realistic! Having trains actually stop at the station, pause for passengers, and > then accelerate away would make it feel like a genuine subway experience.
 > 
@@ -21,27 +21,29 @@ I had the idea to see something that invoked standing in a subway station watchi
 > 
 > Station Stops:
 > 
-> Trains slow down as they approach the "platform" (maybe center of the header)
-> Come to a complete stop for 2-3 seconds (like passengers boarding/exiting)
-> Gradually accelerate from the stop with realistic easing
-> Maybe add a subtle "whoosh" effect as they pick up speed
+>  Trains slow down as they approach the "platform" (maybe center of the header)
+>  Come to a complete stop for 2-3 seconds (like passengers boarding/exiting)
+>  Gradually accelerate from the stop with realistic easing
+>  Maybe add a subtle "whoosh" effect as they pick up speed
+>
 > Realistic Timing:
 > 
-> Not every train stops - some express trains blow right through
-> Different stop durations (local trains stop longer than express)
-> Staggered timing so trains aren't all stopping at once
+>  Not every train stops - some express trains blow right through
+>  Different stop durations (local trains stop longer than express)
+>  Staggered timing so trains aren't all stopping at once
+>
 > Enhanced Effects:
 > 
-> Slight brightness increase when stopped (like train doors opening/interior lights)
-> Maybe a subtle glow pulse during the stop
-> Smoother acceleration curves that feel natural
-> This would make your header feel like you're literally standing in a tech career "station" watching different pathway opportunities arrive, pause (giving students time to decide), and then depart toward their destinations!
+>  Slight brightness increase when stopped (like train doors opening/interior lights)
+>  Maybe a subtle glow pulse during the stop
+>  Smoother acceleration curves that feel natural
+>  This would make your header feel like you're literally standing in a tech career "station" watching different pathway opportunities arrive, pause (giving students time to decide), and then depart toward their destinations!
 > Three Different Trains:
 > 
-> Express Train (gold/yellow) - Fast-moving, goes left-to-right every 12 seconds
-> Local Train (navy blue) - Medium speed, goes right-to-left every 16 seconds
-> Slow Train (subtle gold) - Leisurely pace, goes left-to-right every 20 seconds
-> Authentic Details:
+>  Express Train (gold/yellow) - Fast-moving, goes left-to-right every 12 seconds
+>  Local Train (navy blue) - Medium speed, goes right-to-left every 16 seconds
+>  Slow Train (subtle gold) - Leisurely pace, goes left-to-right every 20 seconds
+>  Authentic Details:
 > 
 > Different heights - trains appear at different "track levels" (20%, 40%, 60% from top)
 > Varying speeds - just like real subway systems with express vs local trains
