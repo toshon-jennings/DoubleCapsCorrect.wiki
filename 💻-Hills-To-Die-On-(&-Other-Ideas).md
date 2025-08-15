@@ -77,6 +77,11 @@ These are the moments that don’t fit neatly—but still shape everything.
 - 🧵 [Follow the GitHub repo](#)  
 - 💬 [Reach out with questions or reflections](#)
 
+| About Toshon |  Main Wiki  |  Featured   |
+|--------------|-------------|-------------|
+| [Learn more](https://toshon-jennings.github.io/caps-cortex/about.html) | [CAps™ Wiki](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki) | [Design](https://jeopardylabs.com/edit2/95768774) |
+
+
 ---
 
 ## 🧭 Final Note
