@@ -3,10 +3,9 @@ This space is for readers who crave clarity, trust, and the occasional existenti
 
 ---
 
-## Start Here
-
-- **[What This Blog Is About](#what-this-blog-is-about)**  
-- **[Who I Am](https://toshon-jennings.github.io/caps-cortex/about.html)**  
+## Articles
+ 
+- **[Always Hallucinating](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki/Always-Hallucinating)**  
 - **[How to Navigate This Space](#how-to-navigate-this-space)**
 
 ---
