@@ -1,4 +1,4 @@
-## **_Systems, stories, and the strange beauty of machine behavior._**  
+## **_Systems, stories, and the strange beauty of human and machine behavior._**  
 This space is for readers who crave clarity, trust, and the occasional existential chuckle.
 
 ---
