@@ -20,11 +20,11 @@ I had the idea to see something that invoked standing in a subway station watchi
 > 
 > **Authentic Details:**
 > 
-> Different heights - trains appear at different "track levels" (20%, 40%, 60% from top)
-> Varying speeds - just like real subway systems with express vs local trains
-> Headlights - some trains have glowing headlight effects
-> Realistic timing - trains don't all move in sync, they arrive independently
-> Depth simulation - different opacities make some trains appear further away
+> - Different heights - trains appear at different "track levels" (20%, 40%, 60% from top)
+> - Varying speeds - just like real subway systems with express vs local trains
+> - Headlights - some trains have glowing headlight effects
+> - Realistic timing - trains don't all move in sync, they arrive independently
+> - Depth simulation - different opacities make some trains appear further away
 > 
 > **Glass/Screen Effect:**
 > 
