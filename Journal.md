@@ -14,9 +14,9 @@ I had the idea to see something that invoked standing in a subway station watchi
 
 > **Three Different Trains:**
 > 
-> - Express Train (gold/yellow) - Fast-moving, goes left-to-right every 12 seconds
-> - Local Train (navy blue) - Medium speed, goes right-to-left every 16 seconds
-> - Slow Train (subtle gold) - Leisurely pace, goes left-to-right every 20 seconds
+>  - Express Train (gold/yellow) - Fast-moving, goes left-to-right every 12 seconds
+>  - Local Train (navy blue) - Medium speed, goes right-to-left every 16 seconds
+>  - Slow Train (subtle gold) - Leisurely pace, goes left-to-right every 20 seconds
 > 
 > **Authentic Details:**
 > 
