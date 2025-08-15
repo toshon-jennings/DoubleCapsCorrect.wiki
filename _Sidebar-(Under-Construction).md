@@ -3,7 +3,7 @@
 ### For more, see Wiki Pages above
 <hr>
 
-### [[💻 Hills To Die On (& Other Ideas) | BLOG]]
+### [[💻 Hills To Die On (& Other Ideas)]]
 
 - [[Dashboard]]
 > **ARTICLES**
