@@ -12,12 +12,12 @@
 - 📄 [[License & Attribution]]
 
 ### 📝 Blog
-- [[💻 Hills To Die On (& Other Ideas)]]
+[[💻 Hills To Die On (& Other Ideas)]]
 
 > **Articles**
 >  - [[Always Hallucinating]]
 
-- [[Dashboard]]
+[[Dashboard]]
 
 ### 🧠 Learning
 
