@@ -13,8 +13,10 @@
 
 ### 📝 Blog
 - [[💻 Hills To Die On (& Other Ideas)]]
-- [[Always Hallucinating]]
 - [[Dashboard]]
+**Articles**
+- [[Always Hallucinating]]
+
 
 ### 🧠 Learning
 
