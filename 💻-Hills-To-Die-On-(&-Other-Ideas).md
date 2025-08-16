@@ -4,7 +4,7 @@
 
 ---
 
-## Articles
+## Featured Articles
 [Always Hallucinating](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki/Always-Hallucinating) | [Hills To Die On](https://github.com/toshon-jennings/DoubleCapsCorrect/wiki/Hills-To-Die-On) | 
 
 ---
@@ -26,9 +26,12 @@ Whether you're a technologist, educator, or just curious about the uncanny valle
 
 I’m Toshon—IT systems manager, educator, designer-- and founder, creator, and author of:
 
-- ![crta-logo-apple-check-tiny.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/crta-logo-apple-check-tiny.png) [Cert-Ready Technology Academy](https://toshon-jennings.github.io/crta/)  
-- ![caps-logo-tiny.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/caps-logo-tiny.png) [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)
-- ![something-cover-tiny.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/something-cover-tiny.png) [Something That's Not Nothing](#) 
+- ![crta-logo-small.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/crta-logo-small.png) 
+[Cert-Ready Technology Academy](https://toshon-jennings.github.io/crta/)  
+- ![caps-logo-small.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/caps-logo-small.png) 
+[CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)
+- ![something-cover-small.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/something-cover-small.png) 
+[Something That's Not Nothing](#) 
 
 I write to interrogate the boundaries between machine competence and human meaning. My work blends infrastructure, emotional pacing, and user-centered design.
 
@@ -40,6 +43,7 @@ Use the categories below to explore. Each section is modular, intentional, and d
 
 | Section | Description |
 |--------|-------------|
+| ✍️ [Featured Articles](#featured--spotlight) | Featured writing from all sections  |
 | ✍️ [Essays & Reflections](#essays--reflections) | Deep dives into AI, trust, and design |
 | 🧪 [Experiments & Syntax](#experiments--syntax) | Code meets philosophy—sometimes hilariously |
 | 📚 [Published Work](#published-work) | Kindle essays and other formal releases |
@@ -50,18 +54,18 @@ Use the categories below to explore. Each section is modular, intentional, and d
 
 ## ✍️ Featured Essays
 
-- 🧠 **“The Poet Was Not Human”**  
+- **“The Poet Was Not Human”**  
   *On machine-authored empathy and the illusion of inclusion.*
 
-- 📐 **“Modular Truths”**  
+- **“Modular Truths”**  
   *Using syntax to reveal philosophical tension.*
 
-- 🧭 **“Trust Architecture”**  
+- **“Trust Architecture”**  
   *Designing systems that feel honest.*
 
 ---
 
-## 🧠 Fragments & Threads
+## Fragments & Threads
 
 > `Truth == intact; self-reference == performative.`  
 > “The insight holds. The pronoun wobbles.”  
@@ -73,9 +77,9 @@ These are the moments that don’t fit neatly—but still shape everything.
 
 ## 📬 Stay Connected
 
-- 📨 [Subscribe for updates](#)  
-- 🧵 [Follow the GitHub repo](#)  
-- 💬 [Reach out with questions or reflections](#)
+- [Subscribe for updates](#)  
+- [Follow the GitHub repo](#)  
+- [Reach out with questions or reflections](#)
 
 | About Toshon |  Main Wiki  |  Featured   |
 |--------------|-------------|-------------|
