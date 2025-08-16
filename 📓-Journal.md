@@ -7,6 +7,8 @@ About to start working on:
 4. Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
 5. Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
 6. Get some sort of email summary from [ChatGPT](https://auth.openai.com/log-in)
+7. Build Board-RepGPT
+8. Revisit SysAudit and upload to GitHub (confirm status)
 
 ### 10:55 AM EST
 I want to do some work on OSIRT-fork and FF.
