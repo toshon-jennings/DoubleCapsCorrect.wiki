@@ -24,14 +24,16 @@ Whether you're a technologist, educator, or just curious about the uncanny valle
 
 ## Who I Am
 
-I’m Toshon—IT systems manager, educator, designer-- and founder, creator, and author of:
+I’m Toshon—author, creator, and founder of:
 
-- ![crta-logo-small.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/crta-logo-small.png) 
-[Cert-Ready Technology Academy](https://toshon-jennings.github.io/crta/)  
-- ![caps-logo-small.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/caps-logo-small.png) 
-[CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)
 - ![something-cover-small.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/something-cover-small.png) 
 [Something That's Not Nothing](#) 
+- ![caps-logo-small.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/caps-logo-small.png) 
+[CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)
+- ![crta-logo-small.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/crta-logo-small.png) 
+[Cert-Ready Technology Academy](https://toshon-jennings.github.io/crta/)
+ 
+By day I'm an IT systems manager and educator,  and by night I design seamless tech experiences.
 
 I write to interrogate the boundaries between machine competence and human meaning. My work blends infrastructure, emotional pacing, and user-centered design.
 
