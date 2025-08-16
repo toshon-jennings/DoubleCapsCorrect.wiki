@@ -9,39 +9,3 @@
 > **ARTICLES**
 >  - [[Always Hallucinating]]
 >  - [[Hills To Die On]]
-
-<hr>
-
-- 🏠 [[Home]]
-- 🧰 [[About CAps™]]
-- 🧬 [[About Cert-Ready Tech Academy]]
-  - 🛣️ [[Certification Pathways]]
-- 📜 [[Project Log]]
-- ❓ [[FAQ]]
-- 📨 [[Contact]]
-- 📄 [[License & Attribution]]
-
-### 🧠 Learning
-
-- 🎓 [[First-Time Setup]]
-- ⌨️ [[CAps™ Keyboard Shortcuts]]
-- 🧠 [[Glossary / Concepts]]
-
-### 🛠️ Stewardship
-
-- 🧭 [[Cockpit Standards]]
-- 🛠️ [[Process Insights]]
-- 🧑‍💻 [[Contributing Guide]]
-- 🤖 [[Multi-Copilot Protocol (Sketch)]]
-
-### 🎨 Branding / Trust
-
-- 🖼️ [[Visual Parity Log]]
-- ✅ [[Verification Pages]]
-- 📍 [[Trust Marker Map]]
-
-### ⏳ Future / Sandbox
-
-- 📌 [[Do Now & Future Lists]]
-- 🧩 [[Open Questions]]
-- 🧪 [[WIP Drafts / Unmerged Notes]]
