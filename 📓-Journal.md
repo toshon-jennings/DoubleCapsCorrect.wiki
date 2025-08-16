@@ -12,7 +12,7 @@ About to start working on:
 > - [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
 > - [ ] Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
 > - [ ] Get some sort of email summary from [ChatGPT](https://auth.openai.com/log-in)
-> - [x] Build Board-RepGPT
+> - [x] Build [Board-RepGPT](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt)
 > - [ ] Revisit SysAudit and upload to GitHub (confirm status)
 
 ### 10:55 AM EST
