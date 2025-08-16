@@ -1,5 +1,7 @@
 ## **8-16-2025**
-### I have several designed saved, but surprisingly the one I've chosen has been refined by ChatGPT, not Claude. The base is the one I built with Claude, but Opus hit a roadblock when trying to design the hero section. It was okay, but I didn't feel anything from it. ChatGPT's communicates more design effort, aiming for integration, while Opus tried to give me what I asked for, but didn't seem to seek guidance from the rest of the site.
+
+### 3:24 PM EST
+I have several designed saved for CRTA site, but surprisingly the one I've chosen has been refined by ChatGPT, not Claude. The base is the one I built with Claude, but Opus hit a roadblock when trying to design the hero section. It was okay, but I didn't feel anything from it. ChatGPT's communicates more design effort, aiming for integration, while Opus tried to give me what I asked for, but didn't seem to seek guidance from the rest of the site.
 
 
 ### 11:00 AM EST
