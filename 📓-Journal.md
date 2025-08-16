@@ -1,4 +1,11 @@
 ## **8-16-2025**
+### 11:00 AM EST
+About to start working on:
+1. CRTA website w/ Claude
+2. About page button fixes
+3. Add tabs to Stackable
+4. Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
+
 ### 10:55 AM EST
 I want to do some work on OSIRT-fork and FF.
 
