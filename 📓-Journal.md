@@ -1,3 +1,9 @@
+## **8-16-2025**
+### 9:27 AM EST
+Why am I not saving various designs produced by Claude on Codepen (or somewhere)? I do have them in the chats, but who wants to go back fishing through them to look for this or that when I could just make my life easier by saving it on Codepen.
+
+***
+
 ## **8-15-2025**
 ### 6:12 PM EST
 I started a new entry for this date because the first one is getting too long. I've had an extremely busy day, so it's wonder that I'm able to update this so frequently.
