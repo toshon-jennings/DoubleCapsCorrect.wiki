@@ -1,6 +1,6 @@
 ![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
 
-## _This space is for readers who crave clarity, trust, and the occasional existential chuckle—or dread)._
+## _This space is for readers who crave clarity, trust, and the occasional existential chuckle—or dread._
 
 ---
 
@@ -11,23 +11,23 @@
 
 ## 📘 What This Blog Is About
 
-This blog explores the intersection of:
+This blog explores the intersections of:
 
-- 🤖 AI psychology and behavior  
-- 🧱 Systems design with emotional intelligence  
-- ✍️ Modular prose and reflective writing  
-- 🧭 Documentation as a philosophical act
+- Human and AI psychology and behavior  
+- Systems design with emotional intelligence  
+- Modular prose and reflective writing  
+- Documentation as a philosophical act
 
 Whether you're a technologist, educator, or just curious about the uncanny valley—we’re building bridges here, not walls.
 
 ---
 
-## 🧠 Who I Am
+## Who I Am
 
-Hi, I’m Toshon—IT systems manager, educator, designer, and founder of:
+I’m Toshon—IT systems manager, educator, designer, and founder of:
 
 - 🎓 [Cert-Ready Technology Academy](#)  
-- !<img src="images/caps-logo.png" width="24" height="24" alt="CAPS Logo" style="vertical-align: middle;"> [CAps](#)
+- ![caps-lpgp.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/caps-logo.png)
 
 I write to interrogate the boundaries between machine competence and human meaning. My work blends infrastructure, emotional pacing, and user-centered design.
 
