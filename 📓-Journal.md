@@ -1,10 +1,14 @@
+<!-- 🕐 1:00  🕜 1:30  🕑 2:00  🕝 2:30  🕒 3:00  🕞 3:30  🕓 4:00  🕟 4:30  🕔 5:00  🕠 5:30  🕕 6:00  🕡 6:30  🕖 7:00  🕢 7:30  
+🕗 8:00  🕣 8:30  🕘 9:00  🕤 9:30  🕙 10:00  🕥 10:30  🕚 11:00  🕦 11:30  🕛 12:00  🕧 12:30 
+_____________________________________________________________________________________________________________________________________________________ -->
+
 ## **8-16-2025**
 
-### 3:24 PM EST
+### 🕒 3:24 PM EST
 I have several designed saved for CRTA site, but surprisingly the one I've chosen has been refined by ChatGPT, not Claude. The base is the one I built with Claude, but Opus hit a roadblock when trying to design the hero section. It was okay, but I didn't feel anything from it. ChatGPT's communicates more design effort, aiming for integration, while Opus tried to give me what I asked for, but didn't seem to seek guidance from the rest of the site.
 
 
-### 11:00 AM EST
+### 🕚 11:00 AM EST
 About to start working on:
 - [x] CRTA website w/ Claude
 - [x] About page button fixes
@@ -15,18 +19,18 @@ About to start working on:
 - [x] Build [Board-RepGPT](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt)
 - [ ] Revisit SysAudit and upload to GitHub (confirm status)
 
-### 10:55 AM EST
+### 🕥 10:55 AM EST
 I want to do some work on OSIRT-fork and FF.
 
 I made changes to the [City Lights Jr Tech Academy](https://toshon-jennings.github.io/city-lights-jr-TA/) site and [CRTA](https://toshon-jennings.github.io/crta/). I am almost happy with the CRTA site, and I'm happy with City Lights Jr., for now. I need a site for City Lights Tech Academy @ Poplar, but I haven't discussed anything about scheduling, etc. with the principal yet.
 
-### 9:27 AM EST
+### 🕤 9:27 AM EST
 Why am I not saving various designs produced by Claude on Codepen (or somewhere)? I do have them in the chats, but who wants to go back fishing through them to look for this or that when I could just make my life easier by saving it on Codepen.
 
 ***
 
 ## **8-15-2025**
-### 6:12 PM EST
+### 🕕 6:12 PM EST
 I started a new entry for this date because the first one is getting too long. I've had an extremely busy day, so it's wonder that I'm able to update this so frequently.
 
 I kinda noticed this before, but Microsoft Copilot is really good at making logos if you can halfway tell it what you want. I have tried logo generation on Claude; I don't even know if it's possible, actually. I'll test and see.
@@ -34,17 +38,17 @@ I kinda noticed this before, but Microsoft Copilot is really good at making logo
 ***
 
 ## **8-15-2025**
-### 8:24 AM EST
+### 🕗 8:24 AM EST
 Whimsical's back on the menu, boys.
 
 They have made some pretty nice updates, so I'm going to spend some time there this weekend. I went there to retrieve "Use Chrome Like an OS" and read the update modal. It gave me much better feelings than when I popped back into Notion a little while ago, although I still doubt that it can come close to what I'd want to get out of it when compared to Notion. I'll see.
 
 TCS: I've achieved a nice design template (style, tone, technique) for the newsletter. I am about to build a chatbot in a Gmail sidebar. I'll update about my success or failure later.
 
-### 10:50 AM EST
+### 🕥 10:50 AM EST
 I'm having Claude restyle the CRTA website. I may have to host it somewhere besides GitHub for more control over the page> I may just set up a web server, although I'm not sure what that will do to my bill.
 
-### 11:34 AM EST
+### 🕦 11:34 AM EST
 I had the idea to see something that invoked standing in a subway station watching trains go back and forth on the CRTA site. 
 
 > **Three Different Trains:**
@@ -105,7 +109,7 @@ Right now, the design does not feature any "trains" stopping.
 ***
 
 ## **8-14-2025**
-### 7:01 AM EST
+### 🕖 7:01 AM EST
 I'm going to see how writing in the morning helps.
 
 Considering time, day jobs are quite invasive.
