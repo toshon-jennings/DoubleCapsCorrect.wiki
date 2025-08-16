@@ -24,10 +24,11 @@ Whether you're a technologist, educator, or just curious about the uncanny valle
 
 ## Who I Am
 
-I’m Toshon—IT systems manager, educator, designer, and founder of:
+I’m Toshon—IT systems manager, educator, designer-- and founder, creator, and author of:
 
 - 🎓 [Cert-Ready Technology Academy](#)  
-- ![caps-lpgp.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/caps-logo.png)
+- ![caps-logo-tiny.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/caps-logo-tiny.png) [CAps™](https://toshon-jennings.github.io/DoubleCapsCorrect/)
+- 
 
 I write to interrogate the boundaries between machine competence and human meaning. My work blends infrastructure, emotional pacing, and user-centered design.
 
