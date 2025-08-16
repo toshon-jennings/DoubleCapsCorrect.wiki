@@ -5,7 +5,7 @@ About to start working on:
 2. About page button fixes
 3. Add tabs to Stackable
 4. Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
-5. Investigate [Google Opal](https://opal.withgoogle.com/)
+5. Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
 
 ### 10:55 AM EST
 I want to do some work on OSIRT-fork and FF.
