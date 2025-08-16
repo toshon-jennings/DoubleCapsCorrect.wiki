@@ -1,4 +1,9 @@
 ## **8-16-2025**
+### 10:55 AM EST
+I want to do some work on OSIRT-fork and FF.
+
+I made changes to the [City Lights Jr Tech Academy](https://toshon-jennings.github.io/city-lights-jr-TA/) site and [CRTA](https://toshon-jennings.github.io/crta/). I am almost happy with the CRTA site, and I'm happy with City Lights Jr., for now. I need a site for City Lights Tech Academy @ Poplar, but I haven't discussed anything about scheduling, etc. with the principal yet.
+
 ### 9:27 AM EST
 Why am I not saving various designs produced by Claude on Codepen (or somewhere)? I do have them in the chats, but who wants to go back fishing through them to look for this or that when I could just make my life easier by saving it on Codepen.
 
