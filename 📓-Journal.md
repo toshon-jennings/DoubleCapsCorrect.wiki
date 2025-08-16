@@ -1,14 +1,17 @@
 ## **8-16-2025**
+### I have several designed saved, but surprisingly the one I've chosen has been refined by ChatGPT, not Claude. The base is the one I built with Claude, but Opus hit a roadblock when trying to design the hero section. It was okay, but I didn't feel anything from it. ChatGPT's communicates more design effort, aiming for integration, while Opus tried to give me what I asked for, but didn't seem to seek guidance from the rest of the site.
+
+
 ### 11:00 AM EST
 About to start working on:
-1. CRTA website w/ Claude
-2. About page button fixes
-3. Add tabs to Stackable
-4. Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
-5. Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
-6. Get some sort of email summary from [ChatGPT](https://auth.openai.com/log-in)
-7. Build Board-RepGPT
-8. Revisit SysAudit and upload to GitHub (confirm status)
+> - [x] CRTA website w/ Claude
+> - [ ] About page button fixes
+> - [ ] Add tabs to Stackable
+> - [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
+> - [ ] Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
+> - [ ] Get some sort of email summary from [ChatGPT](https://auth.openai.com/log-in)
+> - [x] Build Board-RepGPT
+> - [ ] Revisit SysAudit and upload to GitHub (confirm status)
 
 ### 10:55 AM EST
 I want to do some work on OSIRT-fork and FF.
