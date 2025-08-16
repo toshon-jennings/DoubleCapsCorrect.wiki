@@ -1,7 +1,6 @@
 ![hills-banner.png](https://raw.githubusercontent.com/toshon-jennings/DoubleCapsCorrect/main/images/hills-banner.png)
 
-## **_Systems, stories, and the strange beauty of human and machine behavior._**  
-This space is for readers who crave clarity, trust, and the occasional existential chuckle.
+## _This space is for readers who crave clarity, trust, and the occasional existential chuckle (or dread)._
 
 ---
 
