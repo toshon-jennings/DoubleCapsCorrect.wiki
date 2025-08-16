@@ -7,7 +7,7 @@ I have several designed saved for CRTA site, but surprisingly the one I've chose
 ### 11:00 AM EST
 About to start working on:
 > - [x] CRTA website w/ Claude
-> - [ ] About page button fixes
+> - [x] About page button fixes
 > - [ ] Add tabs to Stackable
 > - [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
 > - [ ] Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
