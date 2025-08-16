@@ -6,14 +6,14 @@ I have several designed saved for CRTA site, but surprisingly the one I've chose
 
 ### 11:00 AM EST
 About to start working on:
-> - [x] CRTA website w/ Claude
-> - [x] About page button fixes
-> - [ ] Add tabs to Stackable
-> - [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
-> - [ ] Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
-> - [ ] Get some sort of email summary from [ChatGPT](https://auth.openai.com/log-in)
-> - [x] Build [Board-RepGPT](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt)
-> - [ ] Revisit SysAudit and upload to GitHub (confirm status)
+- [x] CRTA website w/ Claude
+- [x] About page button fixes
+- [ ] Add tabs to Stackable
+- [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
+- [ ] Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
+- [ ] Get some sort of email summary from [ChatGPT](https://auth.openai.com/log-in)
+- [x] Build [Board-RepGPT](https://chatgpt.com/g/g-68a0a04a2a2481919ce77de6dde3d644-board-repgpt)
+- [ ] Revisit SysAudit and upload to GitHub (confirm status)
 
 ### 10:55 AM EST
 I want to do some work on OSIRT-fork and FF.
