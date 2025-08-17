@@ -18,7 +18,8 @@
 > 
 > **[[🧠 RESOURCES]]**
 > **[[🗣️ SOCIAL]]**
-
+> 
+> **[[JOURNAL]]**
 
 
 
