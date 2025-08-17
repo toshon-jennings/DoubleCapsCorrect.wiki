@@ -12,6 +12,14 @@
 
 ***
 
+### [[📮 Contact]]
+
+> [About me](bit.ly/About-Toshon) | 
+> [Email me](mailto:toshon.tech@gmail.com) | 
+> [Cert-Ready Tech Academy](https://toshon-jennings.github.io/crta/) | 
+
+***
+
 ### [[🗄️ Office & Desktop]]
 
 > [[🧩 PROJECTS]] | 
@@ -36,13 +44,6 @@
 > [Security Game](https://github.com/toshon-jennings/security-game_number-one) | 
 > [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect)
 
-***
-
-### [[📮 Contact]]
-
-> [About me](bit.ly/About-Toshon) | 
-> [Email me](mailto:toshon.tech@gmail.com) | 
-> [Cert-Ready Tech Academy](https://toshon-jennings.github.io/crta/) | 
 
 ***
 
