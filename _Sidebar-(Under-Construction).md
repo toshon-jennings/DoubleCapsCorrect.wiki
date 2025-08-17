@@ -16,6 +16,7 @@
 > **[[🧩 PROJECTS]]**
 > **[[🔗 LINKS]]**
 > **[[🛠️ TOOLS]]**
+> 
 > **[[🧠 RESOURCES]]**
 > **[[🗣️ SOCIAL]]**
 
