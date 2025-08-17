@@ -12,7 +12,6 @@
 
 ### [[🗄️ Office & Desktop]]
 
-- [[Desktop]]
 > **[[🧩 PROJECTS]]**
 > **[[🔗 LINKS]]**
 > **[[🛠️ TOOLS]]**
