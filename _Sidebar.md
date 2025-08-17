@@ -29,7 +29,7 @@
 
 ### [[🗄️ Office & Desktop]]
 
-> [[🧩 PROJECTS]] | 
+> [[🧬 PROJECTS]] | 
 > [[🔗 LINKS]] | 
 > [[🛠️ TOOLS]]
 > 
