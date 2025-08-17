@@ -10,15 +10,15 @@
 >
 > Extensions Bar
 
-## **[[🧩 PROJECTS]]**
+## [[🧩 PROJECTS]]
 
-## **[[🔗 LINKS]]**
+## [[🔗 LINKS]]
 
-## **[[🛠️ TOOLS]]**
+## [[🛠️ TOOLS]]
 
-## **[[🧠 RESOURCES]]**
+## [[🧠 RESOURCES]]
 
-## **[[🗣️ SOCIAL]]**
+## [[🗣️ SOCIAL]]
 
 
 
