@@ -14,14 +14,14 @@
 
 ### [[🗄️ Office & Desktop]]
 
-> [[🧩 PROJECTS]]
-> [[🔗 LINKS]]
+> [[🧩 PROJECTS]] | 
+> [[🔗 LINKS]] | 
 > [[🛠️ TOOLS]]
 > 
-> [[🧠 RESOURCES]]
+> [[🧠 RESOURCES]] | 
 > [[🗣️ SOCIAL]]
 > 
-> [[📓 Journal]]
+> [[📓 Journal]] | 
 > [[💼 Portfolio]]
 
 
