@@ -27,6 +27,18 @@
 
 ***
 
+### [[🧩 Recommended Complementary Tools> [Stackable](#)
+>
+> [OneTab](#)
+>
+> [Google Tab Groups](#)
+>
+> Bookmarks Bar
+>
+> Extensions Bar
+
+***
+
 ### [[🗄️ Office & Desktop]]
 
 > [[🧬 PROJECTS]] | 
