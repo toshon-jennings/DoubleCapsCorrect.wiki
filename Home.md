@@ -46,6 +46,6 @@ The CAps Wiki is still being written, but I'm making updates regularly.
   </ul>
 </section>
 
----
-
 This wiki exists to reflect _how CAps behaves, evolves, and responds to emerging user needs_. If you're a contributor, user, or curious observer, you're welcome to explore—and if something feels off, odds are it’s already being restored.
+
+---
