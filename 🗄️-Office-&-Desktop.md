@@ -1,4 +1,4 @@
-# DESKTOP PURPOSE: Organize online activities, tools, and presence
+## PURPOSE: Organize online activities, tools, and presence
 * Optional complementary tools:
 > [Stackable](#)
 >
