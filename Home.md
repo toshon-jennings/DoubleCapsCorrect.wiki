@@ -48,5 +48,7 @@ The CAps Wiki is still being written, but I'm making updates regularly.
 
 ---
 
-This wiki exists to reflect _how CAps behaves, evolves, and responds to emerging user needs_. If you're a contributor, user, or curious observer, you're welcome to explore—and if something feels off, odds are it’s already being restored.
+This wiki exists to reflect _how CAps behaves, evolves, and responds to emerging user needs_. If you're a contributor, user, or curious observer, you're welcome to explore—and if something feels off, odds are it’s already being restored. 
+
+It also exists as a portal into the broader ecosystem of ideas, products, and services that I represent. Feel free to explore. Much of what is here exists for my own information, but this is a public place so feel free to explore.
 
