@@ -27,7 +27,9 @@
 
 ***
 
-### [[🧩 Recommended Complementary Tools> [Stackable](#)
+### [[🧩 Recommended Complementary Tools]]
+
+> [Stackable](#)
 >
 > [OneTab](#)
 >
