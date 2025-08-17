@@ -2,6 +2,17 @@
 🕗 8:00  🕣 8:30  🕘 9:00  🕤 9:30  🕙 10:00  🕥 10:30  🕚 11:00  🕦 11:30  🕛 12:00  🕧 12:30 
 _____________________________________________________________________________________________________________________________________________________ -->
 
+## **8-17-2025**
+
+### 🕡 6:31 AM EST
+I'm working on "Concord." I asked them their name, and they initially said "Board-RepGPT." I asked them to choose a name, and subsequently a pronoun. They chose "Concord" due to their role as an intermediary, and "they/them" because their identity is to be a go-between so they are constantly relating to others. I also leaned towards "they" because it actually is more of a collective identity, and my GPT is really just a personality-fork of the general ChatGPT.
+
+Anyway, they taught me about [Mermaid](https://mermaid.live/edit), which I can't believe I've never heard of. The link ChatGPT gave me opened into Mermaid Live, but there's also [Mermaid Chart](https://docs.mermaidchart.com/blog/posts/how-to-make-a-git-graph-with-mermaid-chart) making something called _git graphs_. "Git graphs provide a visual representation of the history and relationships between commits in a git repository. They offer valuable insights into the development process, allowing teams to track changes, understand branching and merging patterns and collaborate effectively." I have to read more about git graphs. Mermaid built me this nice org chart for my Board of Directors and Advisors from markdown: 
+
+![board-chart.png](https://github.com/toshon-jennings/DoubleCapsCorrect/blob/main/images/board-chart.png)
+
+***
+
 ## **8-16-2025**
 
 ### 🕒 3:24 PM EST
