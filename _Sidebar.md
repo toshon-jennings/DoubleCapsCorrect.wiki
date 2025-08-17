@@ -1,7 +1,7 @@
 ## Quick Links 
 
 ### For more, see Wiki Pages above
-<hr>
+***
 
 ### [[💻 Hills To Die On (& Other Ideas)]]
 
@@ -9,7 +9,6 @@
 > **ARTICLES**
 >  - [[Always Hallucinating]]
 >  - [[Hills To Die On]]
-
 
 ***
 
@@ -39,6 +38,13 @@
 
 ***
 
+### [[📮 Contact]]
+
+> [About me](bit.ly/About-Toshon)
+> [Email me](mailto:toshon.tech@gmail.com)
+> [Cert-Ready Tech Academy](https://toshon-jennings.github.io/crta/)
+
+***
 
 
 
