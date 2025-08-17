@@ -11,9 +11,9 @@
 
 ## 📘 What This Blog Is About
 
-This blog explores the intersections of:
+This blog explores:
 
-- Human and AI psychology and behavior  
+- The intersections of human and AI psychology and behavior  
 - Systems design with emotional intelligence  
 - Modular prose and reflective writing  
 - Documentation as a philosophical act
