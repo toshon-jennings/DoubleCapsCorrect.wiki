@@ -56,8 +56,6 @@
 
 ### [[🧩 Recommended Complements]]
 
-_Google's AI reports that OneTab is available for Chrome (Chromium) and Firefox, but Stackable is only available in the Chrome Web Store. There are similar extensions available for Firefox._ 
-
 > [Stackable](https://chromewebstore.google.com/detail/stackable-bookmark-and-ta/coonllecklpiahhjkmnjidiaccefopli?hl=en&pli=1)
 >
 > [OneTab](#)
@@ -70,3 +68,4 @@ _Google's AI reports that OneTab is available for Chrome (Chromium) and Firefox,
 
 ***
 
+_Gemini reports that OneTab is available for Chrome (Chromium) and Firefox, but Stackable is only available in the Chrome Web Store. There are similar extensions available for Firefox._ 
