@@ -12,7 +12,7 @@ ________________________________________________________________________________
 - [ ] Revisit SysAudit and upload to GitHub (confirm status)
 - [ ] Dig through Craft, LinkedIn and other writing platforms for content for Quick Links sidebar
 
-I haven't touched the To Do list yet, but I am just putting this here as a reminder of how useful GitHub is becoming as an an online activity hub. I redid the way I'm using the sidebar, which is now my online nav hub for projects, tools/resources, etc.
+I haven't touched the To Do list yet, but I am just putting this here as a reminder of how useful GitHub is becoming as an an online activity hub. I redid the way I'm using the sidebar, which is now my primary nav hub for projects, tools/resources, etc. This works better for all of my personal-professional stuff, although I do think that Stackable is still better for the day job.
 
 ***
 
