@@ -10,7 +10,7 @@ I'm working on "Concord." I asked them their name, and they initially said "Boar
 Anyway, they taught me about [Mermaid](https://mermaid.live/edit), which I can't believe I've never heard of. The link ChatGPT gave me opened into Mermaid Live, but there's also [Mermaid Chart](https://docs.mermaidchart.com/blog/posts/how-to-make-a-git-graph-with-mermaid-chart) making something called _git graphs_: 
 > Git graphs provide a visual representation of the history and relationships between commits in a git repository. They offer valuable insights into the development process, allowing teams to track changes, understand branching and merging patterns and collaborate effectively." 
 
-I have to read more about them. Mermaid built me this nice org chart for my Board of Directors and Advisors from markdown: 
+I have to read more about them. Mermaid built me this nice org chart for my Board of Directors and Advisors from markdown using its AI: 
 
 ![board-chart.png](https://github.com/toshon-jennings/DoubleCapsCorrect/blob/main/images/board-chart.png)
 
