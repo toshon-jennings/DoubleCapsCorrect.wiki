@@ -15,15 +15,15 @@
 
 ### [[🗄️ Office & Desktop]]
 
-> **[[🧩 PROJECTS]]**
-> **[[🔗 LINKS]]**
-> **[[🛠️ TOOLS]]**
+> [[🧩 PROJECTS]]
+> [[🔗 LINKS]]
+> [[🛠️ TOOLS]]
 > 
-> **[[🧠 RESOURCES]]**
-> **[[🗣️ SOCIAL]]**
+> [[🧠 RESOURCES]]
+> [[🗣️ SOCIAL]]
 > 
-> **[[📓 Journal]]**
-> **[[💼 Portfolio]]**
+> [[📓 Journal]]
+> [[💼 Portfolio]]
 
 
 ***
