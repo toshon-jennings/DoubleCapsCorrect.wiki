@@ -1,13 +1,13 @@
-## Quick Links 
+# Quick Links 
 
 ### For more, see Wiki Pages above
 ***
 
-### [[💻 Hills To Die On (& Other Ideas)]]
+## [[💻 Hills To Die On (& Other Ideas)]]
 
 **[[Dashboard (Under Construction)]]**
 
-> **ARTICLES**
+> ### ARTICLES
 >  - [[Always Hallucinating]]
 >  - [[Hills To Die On]]
 
