@@ -4,6 +4,19 @@ ________________________________________________________________________________
 
 ## **8-17-2025**
 
+### 🕗 8:10 AM EST
+- [ ] Add tabs to Stackable
+- [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
+- [ ] Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
+- [ ] Get some sort of email summary from [ChatGPT](https://auth.openai.com/log-in)
+- [ ] Revisit SysAudit and upload to GitHub (confirm status)
+
+I haven't touched the To Do list yet, but I am just putting this here as a reminder of how useful GitHub is becoming as an an online activity hub.
+
+***
+
+## **8-17-2025**
+
 ### 🕖 7:04 AM EST
 - [ ] Add tabs to Stackable
 - [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
