@@ -54,7 +54,7 @@
 
 ***
 
-### [[🧩 Recommended Complementary Tools]]
+### [[🧩 Recommended Complementarys]]
 
 > [Stackable](#)
 >
