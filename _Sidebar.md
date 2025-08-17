@@ -5,7 +5,7 @@
 
 ### [[💻 Hills To Die On (& Other Ideas)]]
 
-- [[Dashboard]]
+- [[Dashboard (Under Construction)]]
 > **ARTICLES**
 >  - [[Always Hallucinating]]
 >  - [[Hills To Die On]]
