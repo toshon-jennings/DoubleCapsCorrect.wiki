@@ -13,7 +13,13 @@
 ### [[🗄️ Office & Desktop]]
 
 - [[Desktop]]
-> **PROJECTS**
-> **LINKS**
+> **[[🧩 PROJECTS]]**
+> **[[🔗 LINKS]]**
+> **[[🛠️ TOOLS]]**
+> **[[🧠 RESOURCES]]**
+> **[[🗣️ SOCIAL]]**
+
+
+
 
 
