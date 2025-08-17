@@ -19,11 +19,7 @@ I haven't touched the To Do list yet, but I am just putting this here as a remin
 ## **8-17-2025**
 
 ### 🕖 7:04 AM EST
-- [ ] Add tabs to Stackable
-- [ ] Read-through and edit (cf. Gemini check) SOMETHING and prepare files for KDP
-- [ ] Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
-- [ ] Get some sort of email summary from [ChatGPT](https://auth.openai.com/log-in)
-- [ ] Revisit SysAudit and upload to GitHub (confirm status)
+(Cf. checklist)
 
 ### 🕡 6:31 AM EST
 I'm working on _Concord_. I asked them their name, and they initially said "Board-RepGPT." I asked them to choose a name, and subsequently a pronoun. They chose "Concord" due to their role as an intermediary, and "they/them" because their identity is to be a go-between so they are constantly relating to others. I also leaned towards "they" because it actually is more of a collective identity, and my GPT is really just a personality-fork of the general ChatGPT.
