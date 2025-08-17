@@ -10,7 +10,7 @@ ________________________________________________________________________________
 - [ ] Investigate [Google Opal](https://opal.withgoogle.com/) and [Archon](https://github.com/coleam00/Archon)
 - [ ] Get some sort of email summary from [ChatGPT](https://auth.openai.com/log-in)
 - [ ] Revisit SysAudit and upload to GitHub (confirm status)
-- [ ] Dig through Craft, LinkedIn and other writing platforms for content for sidebar
+- [ ] Dig through Craft, LinkedIn and other writing platforms for content for Quick Links sidebar
 
 I haven't touched the To Do list yet, but I am just putting this here as a reminder of how useful GitHub is becoming as an an online activity hub. I redid the way I'm using the sidebar, which is now my online nav hub for projects, tools/resources, etc.
 
