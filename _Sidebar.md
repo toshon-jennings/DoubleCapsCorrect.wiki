@@ -19,7 +19,7 @@
 
 > [About me](https://toshon-jennings.github.io/caps-cortex/about.html) | [Email me](mailto:toshon.tech@gmail.com)
 > 
-> [Cert-Ready Tech Academy, LLC](https://toshon-jennings.github.io/crta/) | 
+> [Cert-Ready Tech Academy, LLC](https://toshon-jennings.github.io/crta/)
 
 ***
 
