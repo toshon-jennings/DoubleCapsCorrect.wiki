@@ -20,6 +20,13 @@
 
 ***
 
+### [[📮 Other Work, Writing, and Resources]]
+
+> - [Use Chrome Browser Like an OS](https://whimsical.com/use-chrome-browser-like-an-os-4jUtNkzWCk3kKFCxZKP29P)
+> - []()
+
+***
+
 ### [[🗄️ Office & Desktop]]
 
 > [[🧩 PROJECTS]] | 
