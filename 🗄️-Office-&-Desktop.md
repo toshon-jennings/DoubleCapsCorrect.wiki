@@ -11,3 +11,5 @@
 > Extensions Bar
 
 ## **[[🧩 PROJECTS]]**
+
+## **[[🔗 LINKS]]
