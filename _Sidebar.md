@@ -17,7 +17,7 @@
 
 ### [[📮 Contact]]
 
-> [About me](bit.ly/About-Toshon) | 
+> [About me](https://bit.ly/About-Toshon) | 
 > [Email me](mailto:toshon.tech@gmail.com) | 
 > [Cert-Ready Tech Academy](https://toshon-jennings.github.io/crta/) | 
 
