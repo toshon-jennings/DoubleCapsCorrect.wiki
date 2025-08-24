@@ -6,18 +6,6 @@ _Right-click links to open in a new tab (GitHub limitation)_
 
 ***
 
-## [[💻 Hills To Die On (& Other Ideas)]]
-
-> ### ARTICLES
->  - [[Always Hallucinating]]
->  - [[Hills To Die On]]
-
---
-
-**[[Dashboard (Under Construction)]]**
-
-***
-
 ### [[📮 Contact]]
 
 > [About me](https://toshon-jennings.github.io/caps-cortex/about.html) | [Email me](mailto:toshon.tech@gmail.com)
@@ -33,21 +21,6 @@ _Right-click links to open in a new tab (GitHub limitation)_
 
 ***
 
-### [[🗄️ Office & Desktop]]
-
-> [[🧬 PROJECTS]] | 
-> [[🔗 LINKS]] | 
-> [[🛠️ TOOLS]]
-> 
-> [[🧠 RESOURCES]] | 
-> [[🗣️ SOCIAL]]
-> 
-> [[📓 Journal]] | 
-> [[💼 Portfolio]]
-
-
-***
-
 ### [[🐙 GitHub]]
 
 > [CRTA](https://github.com/toshon-jennings/crta) | 
@@ -57,21 +30,4 @@ _Right-click links to open in a new tab (GitHub limitation)_
 > [Security Game](https://github.com/toshon-jennings/security-game_number-one) | 
 > [CAps™](https://github.com/toshon-jennings/DoubleCapsCorrect)
 
-
 ***
-
-### [[🧩 Recommended Complements]]
-
-> [Stackable](https://chromewebstore.google.com/detail/stackable-bookmark-and-ta/coonllecklpiahhjkmnjidiaccefopli?hl=en&pli=1)
->
-> [OneTab](#)
->
-> [Google Tab Groups](#)
->
-> Bookmarks Bar
->
-> Extensions Bar
-
-_Gemini reports that OneTab is available for Chrome (Chromium) and Firefox, but Stackable is only available in the Chrome Web Store. There are similar extensions available for Firefox._ 
-
----
